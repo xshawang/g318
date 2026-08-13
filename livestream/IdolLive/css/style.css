@@ -1,0 +1,151 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: black;
+}
+
+/* Wrapper giúp canh giữa video */
+.video-wrapper {
+    /* display: flex; */
+    justify-content: center;
+    /* Căn giữa ngang */
+    align-items: center;
+    /* Căn giữa dọc */
+    height: 100vh;
+    /* Chiếm toàn bộ chiều cao màn hình */
+    background-color: black;
+    /* Màu nền (tùy chọn) */
+}
+
+/* Đảm bảo video không vượt quá màn hình */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+
+.top-right {
+    display: none;
+}
+
+.bottom-right {
+    display: none;
+}
+
+@media only screen and (max-height: 500px) {
+    .top-right {
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 999;
+    }
+
+    .bottom-right {
+        display: block;
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        z-index: 999;
+    }
+
+    .sound {
+        margin-left: auto;
+        margin-right: 0;
+        margin-top: 5px;
+        width: 10vw;
+        position: relative;
+    }
+
+    .sound .soundImg {
+        display: none;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .bottom-right .boardInfo {
+        position: relative;
+        background-color: #3C3631;
+        border-radius: 5px;
+        min-width: 12vw;
+    }
+
+    .boardInfo-content {
+        color: #FFEBB1;
+        z-index: 2;
+        padding: 2vw 3vw;
+        font-size: 4vw;
+        box-sizing: border-box;
+        font-family: 'Myriad Pro';
+    }
+
+    .boardInfo-content p {
+        margin: 0px;
+        font-family: 'Myriad Pro';
+        white-space: nowrap;
+        text-align: left;
+    }
+
+    .boardInfo-content .row {
+        display: flex;
+        align-items: center;
+        gap: 2vw;
+    }
+
+    .icon {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .boardInfo-content .sessionId {
+        color: white
+    }
+
+    .boardInfo-content .dealerName {
+        color: #FF9500;
+        position: relative;
+        text-transform: uppercase;
+        font-size: 4vw;
+    }
+}
+
+video {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+}
+
+#videoPoster {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    background-color: black;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+@media only screen and (max-height: 500px) {
+    .video-container {
+        overflow: hidden;
+    }
+
+    video {
+        transform: scale(2.65) translate(0px, 22px);
+        transform-origin: center center;
+    }
+}

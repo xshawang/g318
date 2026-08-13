@@ -1,0 +1,283 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: black;
+}
+
+video {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.video-wrapper {
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center; /* Căn giữa dọc */
+    height: 100vh; /* Chiếm toàn bộ chiều cao màn hình */
+    background-color: black; /* Màu nền (tùy chọn) */
+}
+
+/* Đảm bảo video không vượt quá màn hình */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    touch-action: none;
+}
+.chanle{
+    display: none;
+}
+.top-right{
+    display: none;
+}
+
+.bottom-score-left{
+    display: none;
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    bottom: 0px;
+}
+
+.bottom-score-right {
+    display: none;
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    bottom: 0px;
+}
+
+.score-group {
+    display: block;
+}
+
+.bonus-group {
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    width: 10vw;
+    height: 17vw;
+    z-index: 999;
+    bottom: 0px;
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+
+.bonus-group.active {
+    opacity: 1;
+    visibility: visible;
+}
+/* Khi muốn active mà không animation */
+.bonus-group.no-anim {
+    transition: none !important;
+}
+.bonus-suit {
+    position: absolute;
+    width: 5vw;
+    height: 6.8vw;
+    transform: translate(0px, 42%);
+}
+.frame-bonus {
+    width: 10vw;
+    height: 17vw;
+}
+
+.rotating-bg {
+    position: absolute;
+    width: 12vw;
+    height: 12vw;
+    transform: translate(0%, 0%);
+    animation: spin 2s linear infinite;
+    z-index: 0; /* ở dưới */
+}
+
+/* Keyframe xoay */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+@font-face {
+    font-family: 'SVNFranko';
+    src: url('SVNFranko.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'MyriadPro';
+    src: url('./../../res/Fonts/MyriadProRegular.ttf') format('truetype');
+}
+
+.gradient-text {
+    font-family: 'SVNFranko';
+    font-size: calc((120 / 1920) * 100vw);
+    font-weight: bold;
+    background: linear-gradient(#FEFEA4, #F5C05D);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 0.1px #E77000;
+    transform: none; 
+    z-index: 1; /* nằm trên */
+    position: relative;
+    transform: translateY(-7%);
+}
+
+.bonus-gradient-text {
+    font-family: 'SVNFranko';
+    font-size: 5vw;
+    background: linear-gradient(#FDFFE4, #FFCE53);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    z-index: 2;
+    position: absolute;
+    transform: translate(5%, -85%);
+}
+
+@media only screen and (max-width: 774px){
+    .top-right{
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 999;
+    }
+    .sound{
+        margin-left: auto; 
+        margin-right: 0;
+        margin-top: 5px;
+        width: 5vw;
+        position: relative;
+    }
+    .sound .soundImg{
+        display: none;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .top-right .boardInfo{
+        position: relative;
+        /* background-color: rgba(0, 0, 0, 0.6); */
+        background-color: #3C3631;
+        border-radius: 5px;
+        min-width: 12vw;
+        height: 5.5vw;
+    }
+    .top-right .bgDealerName{
+        position: relative;
+        width: 112px;
+        height: 44px;
+        object-fit: cover;
+        top: unset;
+        left: unset;
+        border-radius: 5px;
+    }
+    .boardInfo-content{
+        font-family: 'MyriadPro';
+        position: relative;
+        top: 5%;
+        left: 0;
+        color: #FFEBB1;
+        z-index: 2;
+        padding: 0.7vw;
+        font-size: 2.3vw;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        justify-content: center;
+    }
+    .boardInfo-content p{
+        margin: 0px;
+        line-height: 1;
+        white-space: nowrap;
+        text-align: left;
+    }
+    .boardInfo-content .sessionId{
+        color: white
+    }
+
+    .boardInfo-content .dealerName{
+        color: #FF9500;
+        position: relative;
+        left: unset;
+        top: unset;
+        text-transform: uppercase;
+        line-height: 0vw;
+        font-size: 2.3vw;
+        text-align: left;
+    }
+
+    .bottom-score-left {
+        left: 15%;
+        bottom: 0%;
+        display: flex;
+    }
+
+    .bottom-score-right  {
+        right: 15%;
+        bottom: 0%;
+        display: flex;
+    }
+
+    .bonus-group {
+        left: 10%;
+        bottom: 30%;
+        display: flex;
+    }
+
+    .video-container {
+        overflow: hidden;
+    }
+    video{
+        transform: scale(2.015) translate(-1.5px, -59.5px);
+        transform-origin: center top;
+    }
+}
+/* Iphone ProMax */
+@media (max-width: 500px) {
+    .video-container {
+        overflow: hidden;
+    }
+
+    video {
+        transform: scale(2.015) translate(1.25px, -24.25px);
+        transform-origin: center top;
+    }
+}
+
+/* Iphone Pro */
+@media (max-width: 450px) {
+    .video-container {
+        overflow: hidden;
+    }
+
+    video {
+        transform: scale(2.015) translate(1px, -21px);
+        transform-origin: center top;
+    }
+}
+
+

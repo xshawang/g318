@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Cảnh Báo Lừa Đảo</title>
+  <!-- Import the Millicast JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@millicast/sdk@latest/dist/millicast.umd.js"></script>
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta charset="utf-8">
+<script src="./ws/WebSocketClient.js?v=4"></script>
+<link rel="stylesheet" href="./IdolLive/tipDealer/styleTip.css?v=4">
+<link rel="stylesheet" href="./IdolLive/tipDealer/styleItemTipStack.css?v=4">
+<link rel="stylesheet" href="./IdolLive/css/style.css?v=4">
+</head>
+
+<body>
+  <div class="video-wrapper">
+    <div class="video-container">
+      <img id="videoPoster" src="" />
+      <video id="my-video" playsinline="" autoplay="" muted="" poster="">
+      </video>
+      <div class="tip-effect-container">
+        <div id="notification-stack-container">
+          <div id="notification-stack"></div>
+        </div>
+        <div id="notification-template" style="display: none;">
+          <div class="notification">
+            <span class="content"></span>
+            <img class="icon" src="">
+            <span class="counter"></span>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-right">
+        <div class="sound" id="soundBtn">
+          <img draggable="false" src="./res/sound-off.png" class="soundImg" id="soundoff">
+          <img draggable="false" src="./res/sound-on1.png" class="soundImg" id="soundon">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+
+<script>
+  const params = new URL(window.location.href).searchParams;
+
+  // Set the credentials for the streaming
+  const yourStreamName = params.get("streamName");
+  const yourStreamAccountId = params.get("streamAccount");
+  const isShowControls = params.get("isShowControls") != undefined ? params.get("isShowControls") : false;
+  const isShowSound = params.get("isShowSound");
+  const authLive = params.get("authLive");
+  const siteKey = params.get("siteKey");
+  const token = params.get("token");
+  const gameCode = params.get("gameCode");
+  const urlBgLoading = params.get("urlBgLoading");
+  var isEnableEffectTip = 0;
+  var muted = false;
+  var countRetry = 0;
+  var maxRetry = 3;
+  const tipContainer = document.querySelector('.tip-effect-container');
+
+  try {
+    isEnableEffectTip = Number(params.get("effectTip"));
+    if (isEnableEffectTip == 0) {
+      tipContainer.style.display = "none";
+      document.documentElement.style.display = "none";
+    } else {
+      tipContainer.style.display = "block";
+    }
+
+  } catch (error) { }
+</script>
+
+
+<script src="./general//warningPhishingScript.js?v=4"></script>
+<script src="./IdolLive/tipDealer/tipDealer.js?v=4"></script>
+
+<script>
+    // Call from TipDealer
+    setCrownPos('36vw', '2vh');
+</script>
+
+</html>

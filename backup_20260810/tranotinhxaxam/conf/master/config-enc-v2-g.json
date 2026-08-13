@@ -1,0 +1,16 @@
+{
+    "API_URL":"aHV2c3c/KShpeWMle35jeyh2PHB3OmAlNw==",
+    "SOCKET_URL":["d3JxOSsqcXQ4OCdpInp9YmQpdT13dg==", "d3JxOSsqcXQ4PSdpInp9YmQpdT13dg=="],
+    "IPMaster1":"d3JxOSsqaypuOCR8f2B6N3c/cXA7YyU4",
+    "IPMaster3":"d3JxOSsqaypuOyR8f2B6N3c/cXA7YyU4",
+    "IPMaster6":"d3JxOSsqaypuPyR8f2B6N3c/cXA7YyU4",
+    "IPMaster7":"d3JxOSsqaypuPCR8f2B6N3c/cXA7",
+    "URL_TOKEN": "token",
+    "URL_CODE": "code",
+    "IS_PRODUCTION": true,
+    "LOBBY_SCENE_NAME": "LobbyNew",
+    "LOGIN_SCENE_NAME": "Login",
+    "USER_TOKEN": "user_token",
+    "IS_DECODE": true,
+    "FISH_CLIENT_TYPE":1
+}

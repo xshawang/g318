@@ -1,0 +1,143 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: black;
+}
+
+/* Wrapper giúp canh giữa video */
+.video-wrapper {
+    /* display: flex; */
+    justify-content: center;
+    /* Căn giữa ngang */
+    align-items: center;
+    /* Căn giữa dọc */
+    height: 100vh;
+    /* Chiếm toàn bộ chiều cao màn hình */
+    background-color: black;
+    /* Màu nền (tùy chọn) */
+}
+
+/* Đảm bảo video không vượt quá màn hình */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    overflow: hidden;
+}
+
+.center {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    transform: translate(0, 0);
+    z-index: 20
+}
+
+.top-right {
+    display: block;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 999;
+}
+
+.bottom-right {
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    z-index: 999;
+}
+
+.sound {
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: 5px;
+    width: 5vh;
+    position: relative;
+}
+
+.sound .soundImg {
+    display: none;
+    width: 100%;
+    object-fit: contain;
+}
+
+.bottom-right .boardInfo {
+    position: relative;
+    background-color: #3C3631;
+    border-radius: 5px;
+    min-width: 12vh;
+}
+
+.boardInfo-content {
+    color: #FFEBB1;
+    z-index: 2;
+    padding: 2vh 3vh;
+    font-size: 4vh;
+    box-sizing: border-box;
+    font-family: 'Myriad Pro';
+}
+
+.boardInfo-content p {
+    margin: 0px;
+    font-family: 'Myriad Pro';
+    white-space: nowrap;
+    text-align: left;
+}
+
+.boardInfo-content .row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+}
+
+.icon {
+    width: 4vh;
+    height: 4vh;
+}
+
+.boardInfo-content .sessionId {
+    color: white
+}
+
+.boardInfo-content .dealerName {
+    color: #FF9500;
+    position: relative;
+    text-transform: uppercase;
+    font-size: 4vh;
+    line-height: 5.5vh;
+}
+
+video {
+    width: 100%;
+    height: auto;
+    transform: scale(1.0) translate(0px, 0px);
+    transform-origin: center center;
+    /* object-fit: cover; */
+}
+
+#videoPoster {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    background-color: black;
+}
+
+.bold {
+    font-weight: bold;
+}

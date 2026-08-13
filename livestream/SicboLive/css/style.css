@@ -1,0 +1,168 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: black;
+}
+
+/* Wrapper giúp canh giữa video */
+.video-wrapper {
+    /* display: flex; */
+    justify-content: center;
+    /* Căn giữa ngang */
+    align-items: center;
+    /* Căn giữa dọc */
+    height: 100vh;
+    /* Chiếm toàn bộ chiều cao màn hình */
+    background-color: black;
+    /* Màu nền (tùy chọn) */
+}
+
+/* Đảm bảo video không vượt quá màn hình */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+.top-right{
+    display: none;
+}
+
+@font-face {
+    font-family: 'MyriadPro';
+    src: url('./../../res/Fonts/MyriadProRegular.ttf') format('truetype');
+}
+
+@media only screen and (max-width: 640px){
+    .chanle{
+        display: flex;
+        position: absolute;
+        bottom: 0;
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        justify-content: space-between;
+    }
+    .chanle img{
+        width: 20vw;
+        object-fit: contain;
+    }
+    .top-right{
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 5px;
+        z-index: 999;
+    }
+    .sound{
+        margin-left: auto; 
+        margin-right: 0;
+        margin-top: 5px;
+        width: 5vw;
+        position: relative;
+    }
+    .sound .soundImg{
+        display: none;
+        width: 100%;
+        object-fit: contain;
+    }
+    /* .top-right .dealerName{
+        left: 50%!important;
+        top: 50%!important;
+        transform: translate(-50%, -50%)!important;
+        width: 100%;
+        height: 100%;
+    } */
+    .top-right .boardInfo{
+        position: relative;
+        /* background-color: rgba(0, 0, 0, 0.6); */
+        background-color: #3C3631;
+        border-radius: 5px;
+        min-width: 12vw;
+        height: 5.5vw;
+    }
+    .top-right .bgDealerName{
+        position: relative;
+        width: 112px;
+        height: 44px;
+        object-fit: cover;
+        top: unset;
+        left: unset;
+        border-radius: 5px;
+    }
+    .boardInfo-content{
+        font-family: 'MyriadPro';
+        position: relative;
+        top: 5%;
+        left: 0;
+        color: #FFEBB1;
+        z-index: 2;
+        padding: 0.7vw;
+        font-size: 2.3vw;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        justify-content: center;
+    }
+    .boardInfo-content p{
+        margin: 0px;
+        line-height: 1;
+        white-space: nowrap;
+        text-align: left;
+    }
+    .boardInfo-content .sessionId{
+        color: white
+    }
+
+    .boardInfo-content .dealerName{
+        color: #FF9500;
+        position: relative;
+        left: unset;
+        top: unset;
+        text-transform: uppercase;
+        line-height: 0vw;
+        font-size: 2.3vw;
+        text-align: left;
+    }
+}
+video {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+}
+.bold{
+    font-weight: bold;
+}
+
+@media only screen and (max-width: 640px) {
+    .video-container {
+        overflow: hidden;
+    }
+    video{
+        transform: scale(1.055) translate(-1px, 0px);
+        transform-origin: center bottom;
+    }
+
+    .boardInfo-content .dealerName {
+        color: #FF9500;
+        position: relative;
+        left: unset;
+        top: unset;
+        text-transform: uppercase;
+        line-height: 0vw;
+        font-size: 2vw;
+        text-align: left;
+    }
+}

@@ -1,0 +1,264 @@
+Key,Description,Vietnamese,English,Thai
+Session,on popup bet history,Phiên,Session,เซชชั่น
+Time,on popup bet history,Thời Gian,Time,เวลา
+TotalBet,on popup bet history,Tổng Cược,Total Bet,เดิมพัน
+LevelBet,on popup bet history mini poker,Mức Cược,Bet Level,ระดับเดิมพัน
+ResultSpin,on popup bet history mini poker,Kết Quả Quay,Spin Result,ผลลัพธ์
+Result,,Kết Quả,Result,ผล
+WinAmountJackpot,,Tiền Thắng jackpot,Jackpot Winnings,เงินชนะแจ็คพอต
+Honors,,Vinh Danh,Winning player name,ชื่อผู้ชนะ
+WinAmount,on popup bet history,Tiền Thắng,Winnings,เงินชนะรวม
+Detailtbet,on popup bet history,Chi Tiết Chơi,Bet Details,รายละเอียดเดิมพัน
+Page,on popup bet history,Trang,Page,หน้า
+LSCTaiXiu,on popup bet history,LỊCH SỬ CƯỢC TÀI XỈU,Betting History,ประวัติการเล่นไฮโล
+LSCTaiXiuMd5,on popup bet history,LỊCH SỬ CƯỢC TÀI XỈU MD5,Betting History,ประวัติการเล่นไฮโล SHA256
+LSCMiniPoker,on popup bet history,LỊCH SỬ CƯỢC MINI POKER,Betting History,ประวัติการเล่นมินิโป๊กเกอร์
+LSCUpDown,on popup bet history,LỊCH SỬ CƯỢC TRÊN DƯỚI,Betting History,ประวัติการเล่นเกมสูงต่ำ
+Account,LSH,Tài Khoản,Account,บัญชี
+Type,LSH,Loại,Type,ชนิด
+Loading,popup rank,Đang tải...,Loading...,กำลังโหลด...
+Loading2,popup rank,ĐANG TẢI...,LOADING...,กำลังโหลด...
+Rank,popup rank,Hạng,Rank,ระดับ
+DisplayName,popup rank,Tên Hiển Thị,Display Name,ชื่อ
+WinLose,popup rank,Tổng Thắng,Total Winnings,เงินชนะทั้งหมด
+Player,session detailt,Người Chơi,Player,ผู้เล่น
+Bets,session detailt,Tiền Cược,Bets,เดิมพัน
+Bet,,,Bet,เดิมพัน
+Refund,session detailt,Trả Lại,Refund,คืนเงิน
+NotEnoughBalance,Toast,Bạn không đủ số dư,Balance's not sufficient,ยอดเงินคงเหลือไม่เพียงพอ
+CantLoadRetry,Toast,Không thể tải. Xin Thử lại!,Cannot load. Please Try Again!,เปิดไม่ขึ้น กรุณาลองใหม่
+Win,on popup bet history,Thắng,Win,ชนะ
+Lose,on popup bet history,Thua,Lose,แพ้
+Draw,on popup bet history,Hoà,Draw,เสมอ
+NoResult,on popup bet history,Chưa Có Kết Quả,No Result,ไม่มีผลลัพธ์
+CancelResult,on popup bet history,Huỷ Kết Quả,Cancel Result,ยกเลิกผลลัพธ์
+Cancel,on popup bet history,Huỷ,Cancel,ยกเลิก
+LSHUpDown,LSH,LỊCH SỬ HŨ TRÊN DƯỚI,UpDown Jackpot History,ประวัติแจ็คพอตเกมสูงต่ำ
+InvalidMoney,,Số tiền không hợp lệ !,Invalid amount!,จำนวนเงินไม่ถูกต้อง
+SentOTP,,Tin nhắn OTP đã được gửi đến số,OTP message has been sent to,OTP ได้ถูกส่งไปที่
+InputOTP,,Vui lòng nhập mã OTP,Please input OTP,กรุณาใส่เลข OTP
+Successfully,,thành công,Successfully,สำเร็จ
+IsThisOk,,Bạn có đồng ý không?,Is this OK?,ตกลง?
+NetworkUnstablePleaseTryAgain,,Không thể kết nối đến máy chủ. Xin Thử lại!,Cannot connect to the server. Please try again!,ติดต่อเซอร์เวอร์ไม่ได้ กรุณาลองใหม่อีกครั้ง!
+from,,từ,From,จาก
+to,,đến,To,ไป
+NotEnoughMoneyCreateTable,Toast,Bạn không đủ tiền tạo bàn chơi!,You don't have enough money to create a table!,เงินไม่พอที่จะสร้างโต๊ะใหม่!
+NotChatTooFast,Toast,Bạn không được chat quá nhanh.,You must not chat too fast.,คุณแชทเร็วเกินไป
+SpamChatTooMuch,Toast,Bạn Spam quá nhiều. Khoá chat trong [x] giây.,Chat locked for [x] seconds for spamming,คุณแชทเร็วเกินไป ล๊อกแชทเป็นเวลา [x] วินาที
+MinMoneyToChat,Toast,Số dư của bạn phải trên [x] để có thể chat,You must have more than [x] THB to chat,คุณต้องมีเงินมากกว่า [x] เพื่อใช้งานระบบแชท
+ClickToChat,,Nhấn để chat...,Click to chat...,คลิกเพื่อแชท
+TitleChat,,TÁN GẪU,CHAT,แชท
+CreateTable,,TẠO BÀN,CREATE TABLE,สร้างโต๊ะ
+People,,Người,Player,ผู้เล่น
+Ok,,OK,OK,ตกลง
+Minimum,,Tối Thiểu,Minimum,ขั้นต่ำ
+NumberOfPeople,,Số Người,Number of People,จำนวนคน
+RankXocDia,,XẾP HẠNG XÓC ĐĨA,Odds and Even Ranking,อันดับเกมคู่คี่
+LSHJackpot,,Nổ hũ,Jackpot Hit!,แจ็คพอตแตก!
+JackpotHistory,,Lịch Sử Hũ,JACKPOT HISTORY,ประวัติแจ็คพอต
+FeatureIsCommingSoon,,Tính năng sắp ra mắt!,This feature is coming soon!,คุณสมบัติจะมาเร็ว ๆ นี้!
+AccountInformation,,Thông Tin Tài Khoản,Player information,ข้อมูลผู้เล่น
+Withdraw,,RÚT KÉT,WITHDRAW,ถอน
+Deposit,,NẠP TIỀN,DEPOSIT,ฝาก
+Players,,Người Chơi,Players,ผู้เล่น
+InvitePlayer,,Hệ thống đã gửi lời mời đến người chơi khác!,Invitations have been sent,ระบบได้ส่งคำเชิญไปยังผู้เล่นอื่นแล้ว!
+QuestRefreshing,,Nhiệm vụ đang được làm mới !,The mission is being refreshed!,ภารกิจกำลังรีเซ็ทใหม่!
+CommingSoonQuest,,Nhiệm vụ sắp được ra mắt !,Missions are coming soon!,ภารกิจใหม่จะมาในเร็ว ๆ นี้!
+LostConnectToServer,,Bị mất kết nối tới máy chủ \nĐang kết nối lại,Lost connection to the server \nReconnecting,สูญเสียการเชื่อมต่อกับเซิร์ฟเวอร์ \nกำลังเชื่อมต่อใหม่
+Notification,,THÔNG BÁO,NOTIFICATION,แจ้งเตือน
+LoadingGame,,Đang Tải Game,Game Loading,กำลังโหลดเกม
+ConnectingToServer,,Đang kết nối đến máy chủ,Connecting to server,กำลังเชื่อมต่อกับเซิร์ฟเวอร์
+CantConnectToServer,,"Không thể kết nối đến máy chủ, xin hãy thử lại.","Unable to connect to server, please try again.",ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ได้ โปรดลองอีกครั้ง
+Leaderboard,,BẢNG XẾP HẠNG,LEADERBOARD,กระดานผู้นำ
+AmountOfMoney,,Số Tiền,Amount,จำนวนเงิน
+Game,,Game,Game,เกม
+ErrorPleaseTryAgain,,Đã có lỗi xảy ra xin vui lòng thử lại sau!,An error occurred please try again later!,เกิดข้อผิดพลาด. กรุณาลองใหม่อีกครั้งในภายหลัง!
+NoMoneyInTheSafe,,Không có tiền trong két sắt !,There's no money in the safe!,ไม่มีเงินในตู้เซฟ!
+UnableToUpdateMoneyInTheSafe,,Không thể cập nhật tiền két sắt. Vui lòng thử lại !,Unable to update money in safe. Please try again !,ไม่สามารถอัพเดตเงินในเซฟได้ กรุณาลองอีกครั้ง !
+NeedInputFullInfomation,,Bạn Cần Nhập Đầy Đủ Thông Tin!,You Must Enter Full Information!,กรุณาใส่ข้อมูลให้ครบ
+BetHistory,,LỊCH SỬ CƯỢC,BETTING HISTORY,ประวัติการเดิมพัน
+NetworkUnstableTryLater,,"Mạng không ổn định, xin hãy thử lại sau!","Network is unstable, please try again later!",เครือข่ายไม่เสถียร โปรดลองอีกครั้งในภายหลัง!
+Detail,,,Detail,รายละเอียด
+ActiveFreeSpin,,Kích Hoạt Free Spin,Activate Free Spin,เปิดใช้งานฟรีสปิน
+ActiveBonusGame,,Kích Hoạt Bonus Game,Activate Bonus Game,เปิดใช้งานเกมโบนัส
+WinJackpot,,Nổ Hũ,Jackpot Hit!,แจ็คพอตแตก!
+SpinResult,,Kết quả quay,Spin Result,ผลการหมุน
+Request,,,Request,ส่งคำขอ
+RequestAgain,,,Request Again,ส่งคำขออีกครั้ง
+WID_BANK_ERR_LESS_THAN_LOWER_BOUND,,Rút tối thiểu {0},The minimum withdrawal amount is {0},จำนวนเงินขั้นต่ำที่จะถอนออกคือ {0}
+WID_BANK_ERR_INVALID_AMOUNT,,Bạn chưa chọn số tiền muốn rút,Please select the amount to withdraw,กรุณาเลือกจำนวนเงินที่จะถอน
+WID_BANK_ERR_MISSING_INPUT_DATA,,Bạn chưa nhập đủ dữ liệu,Please fill in the missing data,กรุณากรอกข้อมูลที่ขาดหายไป
+WID_WITHDRAW_SUCCESS,,Bạn đã rút thành công,Withdraw successfully,การถอนเงินสำเร็จ
+WID_CRT_ERR_MISSING_WALLET,,Địa chỉ ví không đúng,Invalid Wallet Address,ที่อยู่กระเป๋าคริปโตไม่ถูกต้อง
+WID_CRT_ERR_MISSING_AMOUNT,,Số tiền không hợp lệ,Invalid Amount,จำนวนเงินไม่ถูกต้อง
+WID_CRT_ERR_NOT_ENOUGH_MONEY,,Bạn không đủ số dư,Insufficient fund,เงินไม่เพียงพอ
+WID_CRT_ERR_LESS_THAN_LOWER_BOUND,,Số tiền rút tối thiểu mỗi lần là {0},The minimum withdrawal amount per transaction is {0},จำนวนเงินขั้นต่ำต่อการถอนคือ {0}
+WID_CRT_ERR_NEED_DEPOSIT_BEFORE_WITHDRAW,,Bạn phải có giao dịch nạp thành công trước khi rút,You have to deposit before withdrawing,คุณต้องฝากเงินก่อนที่จะถอนออกได้
+WID_CRT_ERR_MORE_THAN_UPPER_BOUND,,Số tiền rút tối đa mỗi lần là {0},The maximum withdrawal amount per transaction is {0},จำนวนเงินสูงสุดที่ถอนออกได้คือ {0}
+Lines,,Tổng dòng,Lines,ไลน์
+TOTAL_LINES,,TỔNG DÒNG,LINES,ไลน์
+WID_NO_LIMIT,,Không giới hạn,Unlimited,ไม่จำกัด
+WID_WITHDRAW_LIMIT,,Giới hạn rút còn lại,Remaining Withdraw Limit,ยอดถอนจำกัดต่อวัน
+WID_LIMIT_RESET,,Giới hạn rút tiền được đặt lại vào lúc nửa đêm (GMT+7) mỗi ngày,Withdraw limit resets at midnight (GMT+7) every day,ยอดถอนจำกัดของวันจะรีเซ็ตทุกวันตอนเที่ยงคืน (GMT+7) 
+WID_BANK_NOTICE_FASTER_PROCESS,,"Nạp và rút tiền từ tài khoản cá nhân để
+xử lý nhanh hơn","Deposit and Withdraw from personal account for
+faster processing","ควรฝากและถอนเงินด้วยบัญชีเดียวกันทุกครั้ง
+เพื่อความรวดเร็วในการโอนเงินเข้าและออกจากระบบ"
+BANK,,NGÂN HÀNG,BANK,ธนาคาร
+ACCOUNTNUMBER,,SỐ TÀI KHOẢN,ACCOUNT NUMBER,เลขบัญชีธนาคาร
+ACCOUNTNAME,,TÊN TÀI KHOẢN,ACCOUNT NAME,ชื่อเจ้าของบัญชี
+AMOUNT,,,AMOUNT,จำนวนเงิน
+EnterAmount,,,Enter Amount,ใส่จำนวนเงิน
+WalletAddress,,,WALLET ADDRESS,ที่อยู่กระเป๋าเงิน
+AMOUNT_THB,,,AMOUNT - THB,จำนวน - บาท
+AMOUNT_USDT,,,AMOUNT - USDT,จำนวน - USDT
+CannotSendOTPThisTime,,,Cannot send OTP at this time,ไม่สามารถส่ง OTP ได้ในขณะนี้
+NO_TRIAL,,Không hỗ trợ ở chế độ chơi thử,Not supported in trial mode,ไม่รองรับในโหมดทดลองเล่น
+NOT_SUPPORT_LINE_CHOOSER,The game does not support line selection mode.,Game không hỗ trợ chế độ chọn dòng,Line selection is not supported in this mode,ไม่รองรับการเลือกไลน์ในโหมดนี้
+NO_BACK_IN_TDK_MINI_GAME,In game looking for items,Đang trong game tìm vật phẩm,You are in the middle of a minigame,ไม่สามารถออกได้ขณะอยู่ในโหมดโบนัส
+SPINNING,Filming...,Đang quay...,Spinning...,กำลังหมุน...
+YouAreInThisGame,,Bạn đang ở game này!,You are in this game!,คุณอยู่ในเกมนี้!
+NOTICE,,,NOTICE,แจ้งข้อมูล
+DEPOSIT_REQUEST_SUCCESSFULLY,,,DEPOSIT request created successfully,คำขอการฝากถูกสร้างแล้ว
+WITHDRAW_REQUEST_SUCCESSFULLY,,,WITHDRAW request created successfully,คำขอการถอนถูกสร้างแล้ว
+YouAreKickedOutOfSystem,,Bạn bị mời ra khỏi hệ thống!,You are removed from the system!,คุณถูกเชิญออกจากระบบ!
+AccountLoggedAnotherDevice,,Tài khoản đã đăng nhập ở thiết bị khác,Your account is logged in on another device,บัญชีเข้าสู่ระบบบนอุปกรณ์อื่น
+AccountHasBeenLoggedOut,,Tài khoản đã bị đăng xuất,Your account has been logged out,บัญชีถูกออกจากระบบแล้ว
+DisplayName2,,Tên Hiển Thị,Display name,ชื่อผู้เล่น
+TextConfirmDisplayName,,Vui lòng nhập tên hiển thị của bạn\n(Tên hiển thị chỉ đặt được một lần duy nhất),Please input your display name\n(Display name cannot be changed later on),กรุณาตั้งชื่อผู้เล่น\nเมื่อตั้งชื่อผู้เล่นแล้วไม่สามารถเปลี่ยนได้
+PlaceHolderDisplayName,,Display name (maximum 15 letters),DISPLAY NAME (MAX 15 LETTERS),ตั้งชื่อผู้เล่น (ไม่เกิน 15 ตัวอักษร)
+CONFIRM,,XÁC NHẬN,CONFIRM,ยืนยัน
+CheckTransaction,,Kiểm tra giao dịch,Check transaction status,ตรวจสอบธุรกรรม
+ExchangeRate,,,Exchange rate,อัตราแลกเปลี่ยน
+Hide,,,Hide,ซ่อน
+SeeMore,,,See more,ดูเพิ่มเติม
+Rate,,,Rate,ประเมิน
+Maxlengthdisplayname,,Tên hiển thị (tối đa {0} ký tự),Display name (max {0} characters),ชื่อผู้เล่น (ใส่ได้สูงสุด {0} ตัวอักษร)
+YouNeedInputDisplayname,,Bạn cần nhập tên hiển thị!,You must enter a display name!,กรุณาตั้งชื่อผู้เล่น!
+DisplaynameMinChar,,Tên hiển thị ít nhất 6 ký tự!,The display name must be at least 6 characters long!,ชื่อผู้เล่นต้องมีความยาวอย่างน้อย 6 ตัวอักษร!
+DisplaynameMaxChar,,Tên hiển thị không được lớn hơn 15 ký tự!,The display name cannot be more than 15 characters!,ชื่อผู้เล่นต้องไม่เกิน 15 ตัวอักษร!
+DisplaynameNotSpecialChar,,"Tên hiển thị không được có dấu, khoảng trắng và kí tự đặc biệt","The display name cannot contain tone marks, spaces or special characters",ชื่อผู้เล่นห้ามมีช่องว่างหรืออักขระพิเศษ
+DisplaynameNotSameName,,Tên hiển thị không được giống tên đăng nhập,The display name cannot be the same as the username,ชื่อผู้เล่นต้องไม่เหมือนกับชื่อเข้าสู่ระบบ
+DisplaynameMaxNum,,Tên hiển thị không được chứa quá {0} kí tự số!,The display name cannot contain more than {0} numeric characters!,ชื่อผู้เล่นห้ามมีตัวเลขเกิน {0} ตัว!
+UpdateDisplaynameSuccess,,Cập nhật tên hiển thị thành công!,Display name updated successfully!,ตั้งชื่อผู้เล่นเรียบร้อยแล้ว!
+DisplaynameNotNull,,Tên hiển thị không được bỏ trống.,Display name cannot be blank.,ชื่อผู้เล่นห้ามเว้นว่างไว้
+NeedDisplaynameNotSameName,,Bạn cần cập nhật tên hiển thị khác tên đăng nhập.,The display name must be different from the username,กรุณาตั้งชื่อผู้เล่นให้ต่างกับชื่อเข้าสู่ระบบ
+UsernameCannotLessThan6Chars,,Tên đăng nhập không được ít hơn 6 ký tự!,The username cannot be less than 6 characters!,ชื่อผู้ใช้ห้ามสั้นกว่า 6 ตัวอักษร!
+UsernameInvalid,,"Tên đăng nhập không được có dấu, khoảng trắng và kí tự đặc biệt","The username must not contain accents, spaces or special characters",ชื่อผู้ใช้ห้ามมีช่องว่างหรืออักขระพิเศษ
+UsernameCannotContainSpaces,,Tên đăng nhập không được chứa khoảng trắng,The username cannot contain spaces,ชื่อผู้ใช้ห้ามมีช่องว่าง
+PasswordCannotContainSpaces,,Mật khẩu không được chứa khoảng trắng,Password cannot have spaces.,ห้ามใช้การเว้นวรรคในรหัสผ่าน
+UsernameCannotLargerThan15Chars,,Tên đăng nhập không được lớn hơn 15 ký tự!,The username cannot have more than 15 characters!,ชื่อผู้ใช้ต้องไม่เกิน 15 ตัวอักษร!
+PasswordCannotLessThan6Chars,,Mật khẩu không được ít hơn 6 ký tự!,The password cannot have less than 6 characters!,รหัสผ่านต้องมีความยาวอย่างน้อย 6 ตัวอักษร!
+RePasswordIncorrect,,Mật khẩu không khớp!,Passwords not match!,รหัสผ่านไม่ถูกต้อง!
+AccountRegistratoinFailed,,"Đăng kí tài khoản thất bại, xin hãy thử lại.","Account registration failed, please try again.",การลงทะเบียนบัญชีล้มเหลว โปรดลองอีกครั้ง
+DontCreateCaptchaTooQuickly,,Vui lòng không tạo Mã Xác Thực quá nhanh!,Please don't generate the Verification Code too quickly!,สร้างรหัสยืนยันเร็วเกินไป! กรุณารอสักครู่
+DontLoginTooQuickly,,Vui lòng không bấm đăng nhập quá nhanh,Please don't click login too quickly,กดเข้าสู่ระบบถี่เกินไป กรุณารอสักครู่
+UsernameCannotBeBlank,,Tên đăng nhập không được bỏ trống!,Username cannot be blank!,ชื่อผู้ใช้ไม่สามารถเว้นว่างได้!
+PasswordCannotBeBlank,,Mật khẩu không được bỏ trống!,Password cannot be blank!,รหัสผ่านไม่สามารถเว้นว่างได้!
+LoginInfomationIncorrect,,Thông tin đăng nhập không đúng,Login information is incorrect,ข้อมูลการเข้าสู่ระบบไม่ถูกต้อง
+AuthenticationCodeCannotEmpty,,Mã xác thực không được để trống!,Authentication code cannot be empty!,รหัสยืนยันตัวตนไม่สามารถเว้นว่างได้!
+CaptchaExpiredCreateNewOne,,"Mã xác thực hết hạn, vui lòng tạo mã mới!","Authentication code expired, please create a new code!",รหัสยืนยันหมดอายุ โปรดสร้างรหัสใหม่!
+LoginFailedPleaseTryAgain,,"Đăng nhập thất bại, xin hãy thử lại.","Login failed, please try again.",การเข้าสู่ระบบล้มเหลว โปรดลองอีกครั้ง
+CaptchaCannotBeBlank,,Mã Captcha không được để trống!,Captcha code cannot be blank!,รหัส captcha ไม่สามารถเว้นว่างได้!
+CaptchaTokenNotFound,,Không tìm thấy token của Captcha!,Captcha token not found!,ไม่พบโทเค็น Captcha!
+FeatureCommingSoon,,Tính năng đang phát triển,Features coming soon,ระบบนี้จะมาในภายหลัง
+GameCommingSoon,,Game sắp ra mắt,Game coming soon,เกมจะมาในเร็ว ๆ นี้
+YouDeniedToPlayThisGame,,Bạn bị từ chối chơi game này!,You are denied to play this game!,ไม่สามารถเล่นเกมนี้ได้
+GameIsUnderMaintenance,,Game đang bảo trì,Game is under maintenance,เกมปิดปรับปรุง
+UnderMaintenance,,Đang bảo trì,Under maintenance,ปิดปรับปรุง
+FeaturesComingSoon,,Tính năng sắp ra mắt,Features coming soon,ระบบนี้จะมาเร็ว ๆ นี้
+QuestIsRefreshing,,Nhiệm vụ đang được làm mới !,Quest is refreshing,เควสกำลังจะมาใหม่
+QuestIsComingSoon,,Nhiệm vụ sắp được ra mắt !,Quest is coming soon,เควสจะมาในเร็ว ๆ นี้
+Username,,,USERNAME,ชื่อผู้ใช้
+Password,,,PASSWORD,รหัสผ่าน
+InputCaptcha,,,INPUT CAPTCHA,ใส่รหัส CAPTCHA
+ReEnterPassword,,,RE-ENTER PASSWORD,รหัสผ่านอีกครั้ง
+CreateNewCaptcha,,,CREATE NEW CAPTCHA,สร้าง CAPTCHA ใหม่
+MissionCompleted,,Hoàn thành nhiệm vụ,Mission completed,ภารกิจเสร็จสิ้น
+RequestOTP,,,Request,รับเลข OTP
+RequestAgainOTP,,,Request Again,รับเลข OTP ใหม่
+YouAreLoggedInOnAnotherDevice,,Bạn đã đăng nhập trên thiết bị khác,You are logged in on another device,คุณเข้าสู่ระบบจากอุปกรณ์อื่น
+YourSessionExpiredLogInAgain,,"Phiên đăng nhập hết hạn, vui lòng đăng nhập lại!","Your session has expired, please log in again!",กรุณาเข้าสู่ระบบอีกครั้ง
+YouNeedCompleteTheGameYouPlayedBefore,,Bạn cần hoàn thành game đã chơi trước đó,You need to complete the game you played before,คุณต้องรอให้เกมก่อนหน้าจบลงก่อน
+JackpotTai,,Jackpot Tài:,Jackpot HI:,แจ็คพอตสูง:
+JackpotXiu,,Jackpot Xỉu:,Jackpot LO:,แจ็คพอตต่ำ:
+YouNotEnoughMoneyToGetIntoRoom,,,You don't have enough money to get into the room,คุณมีเงินไม่พอเล่นในห้องนี้
+WatchMore,,Xem Thêm,See more,ดูเพิ่มเติม
+ConnectToServerFail,,Kết nối đến máy chủ thất bại!,Connection to server failed!,การเชื่อมต่อกับเซิร์ฟเวอร์ล้มเหลว!
+UpdatingQuest,,Nhiệm vụ đang cập nhật,Quest updating soon,ภารกิจใหม่จะมาในเร็ว ๆ นี้!
+GUIDE,,,GUIDE,แนะนำ
+CannotDownloadLSC,,Không thể tải lịch sử cược. Xin Thử lại!,Unable to load Bet History. Please try again!,ไม่สามารถโหลดประวัติการเดิมพันได้ กรุณาลองใหม่อีกครั้ง!
+CannotDownloadFAQ,,Không thể tải luật chơi. Xin Thử lại!,Unable to load Guide. Please try again!,ไม่สามารถโหลดคู่มือได้ กรุณาลองใหม่อีกครั้ง!
+CannotDownloadPopup,,Không thể tải popup. Xin Thử lại!,Unable to load Popup. Please try again!,ไม่สามารถโหลดป๊อปอัปได้ กรุณาลองอีกครั้ง!
+CannotDownloadTransactionHistory,,Không thể tải lịch sử giao dịch. Xin Thử lại!,Unable to load Transaction History. Please try again!,ไม่สามารถโหลดประวัติการทำธุรกรรมได้ กรุณาลองอีกครั้ง!
+CannotDownloadPopupMoreUser,,Không thể tải người chơi. Xin Thử lại!,Unable to load more users. Please try again!,ไม่สามารถโหลดผู้ใช้เพิ่มเติมได้ กรุณาลองอีกครั้ง!
+HighCard,,Mậu Thầu,High Card,ไพ่สูง
+Pair,,Đôi,Pair,หนึ่งคู่
+TwoPair,,Thú,Two Pair,สองคู่
+ThreeOfKind,,Xám Cô,Three of a Kind,ตอง
+Straight,,Sảnh,Straight,สเตรท
+Flush,,Thùng,Flush,ฟลัช
+FullHouse,,Cù Lũ,Full House,ฟูลเฮ้าส์
+FourOfKind,,Tứ Quý,Four of a Kind,โฟร์การ์ด
+StraightFlush,,Thùng Phá Sảnh,Straight Flush,สเตรทฟลัช
+GameAutoSpinGoodluck,,"Game sẽ tiếp tục tự quay, Chúc Bạn may mắn!","The game will continue to spin automatically, Good luck!",เกมจะหมุนโดยอัตโนมัติ ขอให้โชคดี!
+SelectAtLeast1Line,,Bạn phải chọn ít nhất 1 dòng.,You must select at least 1 line.,คุณต้องเลือกอย่างน้อย 1 ไลน์
+RefundMoneyBalanceOdds,,Trả Tiền Cân Cửa.,Balancing Wagers Refund,จ่ายเงินคืน
+FreeSpin,,Free Spin,Free Spin,หมุนฟรี
+BettingTimeOver,,Đã hết thời gian đặt cược!,Betting time is over!,หมดเวลาเดิมพันแล้ว!
+YouNotEnoughMoney,,,You don't have enough money,คุณมีเงินไม่พอ
+PROCESSING,,,PROCESSING,กำลังดำเนินการ
+FINISHED,,,FINISHED,เสร็จสิ้น
+CANCELLED,,,CANCELLED,ยกเลิก
+PENDING,,,PENDING,รอดำเนินการ
+DEPOSIT_BANK,,,Deposit by bank,ฝากโดยการโอนเข้าธนาคาร
+DEPOSIT_CRYPTO,,,Deposit by crypto,ฝากโดยการโอนเข้ากระเป๋าคริปโต
+WITHDRAW_BANK,,,Withdraw by bank,ถอนโดยการโอนเข้าธนาคาร
+WITHDRAW_CRYPTO,,,Withdraw by crypto,ถอนโดยการโอนเข้ากระเป๋าคริปโต
+WaitToLeaveRoom,,,"You in the queue to exit the room, please wait until the game ends",คุณอยู่ในคิวออกจากห้อง กรุณารอจนกว่าจะจบเกม
+StayInRoom,,,You will stay and continue,คุณยกเลิกการออกจากห้องและต้องเล่นเกมต่อที่นี่
+LoadingGamePleaseWait,,Đang tải game xin vui lòng chờ,"Loading game, please wait",กำลังโหลดเกม กรุณารอสักครู่
+WeakNetwork,,Đường truyền mạng yếu!,Disconnected from the server.,ท่านหลุดออกจากเซิฟเวอร์
+CalendarNotChooseYear,,You cannot choose this year!,You cannot choose this year!,ไม่สามารถเลือกปีนี้ได้
+RoomUnderMaintenance,,"Bàn chơi với mức cược [x] đang bảo trì, hãy thử mức cược thấp hơn","The room with the bet level [x] is under maintenance, please try a lower bet level",ห้องที่มีระดับเดิมพัน [x] กำลังอยู่ระหว่างการบำรุงรักษา กรุณาลองระดับเดิมพันที่ต่ำกว่า
+GameDownloadFailed,,Tải game thất bại,Game download failed,การดาวน์โหลดเกมล้มเหลว
+GameX2,,,Game X2,เกม X2
+Jackpot2,,Nổ hũ,Jackpot,แจ๊คพอท
+Cashout,,Cashout,Cashout,การจ่ายเงินออก
+SessionID,,,Session ID,ID รอบเกม
+UpdateSuccess,,Cập nhật thành công,Update successful,Update successful
+Multiplier,,,Multiplier,ตัวคูณ
+Dice,,,Dice,ลูกเต๋า
+SeeDetailInGameHistory,,,See details in game history,กรุณาดูข้อมูลละเอียดในเกม
+Red,,,Red,สีแดง
+White,,,White,สีขาว
+WinningStreak,,bet history updown game,Winning streak,ชนะต่อเนื่อง
+Times,,bet history updown game,Times,ครั้ง
+NoPromotions,,,No promotions available at the moment. Please check back later.,ยังไม่มีโปรโมชั่นในตอนนี้ กรุณาเช็คใหม่ภายหลัง
+LoginFailedPleaseLoginAgain,,"Đăng nhập thất bại, vui lòng đăng nhập lại!","Login failed, please login again!",เข้าสู่ระบบผิดพลาด โปรดลองอีกครั้ง
+ClickingTooOften,,,You are clicking too often!,คุณคลิ๊กถี่เกินไป
+ChatItemTextTop,,,Top,ด้านบน
+EnterPasscode,,,ENTER PASSCODE,
+BaccaratIsOpening,,,Cannot play Mini Baccarat while playing Baccarat,ไม่สามารถเล่นมินิบาคาร่าได้ระหว่างเล่นบาคาร่าหลัก
+PlayerNotReady,,Có người chơi chưa sẵn sàng. Bạn có muốn bắt đầu?,Some players are not ready yet. Do you still want to start?,มีบางคนยังไม่พร้อม คุณต้องการเริ่มเกมเลยไหม?
+PleaseWaitNextRound,,"Bàn đang chơi, xin vui lòng chờ!","Current round is in-progress. Please, wait!",เกมกำลังดำเนิน กรุณารอสักครู่!
+new_update,,TẢI BẢN CÀI ĐẶT,INSTALL NEW VERSION,กรุณาอัพเดท
+new_update_description,,VUI LÒNG CÀI ĐẶT PHIÊN BẢN MỚI NHẤT,PLEASE INSTALL NEWEST VERSION,กรุณาอัพเดทแอพก่อนเพื่อใช้งาน
+maintenance_no_time,,Hiện tại hệ thống đang trong quá trình bảo trì tạm thời.,The system is currently undergoing \ntemporary maintenance.\nPlease come back later.,ขณะนี้ระบบกำลังอยู่ในระหว่างการบำรุงรักษาชั่วคราว\nกรุณาเข้ามาใหม่ภายหลัง
+maintenance_with_time,,Hiện tại hệ thống đang được trình bảo trì tạm thời trong [time_key] phút.,The system is currently undergoing \ntemporary maintenance.\nPlease check back in [time_key] minutes.,ขณะนี้ระบบกำลังอยู่ในระหว่างการบำรุงรักษาชั่วคราว\nกรุณากลับมาใหม่ใน [time_key] นาที
+support_line_chat,,BKK.WIN - THAILAND,BKK.WIN - THAILAND,BKK.WIN ไลน์
+support_line_channel,,SUPPORT CHANNEL,SUPPORT CHANNEL,ติดต่อทีมงานผ่านไลน์
+support_tele,,BKK.WIN OFFICIAL,BKK.WIN OFFICIAL,BKK.WIN เทเลแกรมหลัก
+support_facebook,,BKK.WIN OFFICIAL,BKK.WIN OFFICIAL,BKK.WIN เพจหลัก
+support_livechat,,SUPPORT LIVECHAT 24/7,SUPPORT LIVECHAT 24/7,แชทหาทีมงาน 24 ชั่วโมง
+support_coming_soon,,Coming soon!,Coming soon!,จะมาในภายหลัง!
+quest_lock,,Complete verify phone number quest to unlock,Complete verify phone number quest to unlock,สำเร็จภารกิจลงทะเบียนเบอร์มือถือเพื่อปลดล๊อก
+TipUnAvailable,,Tip hiện không khả dụng,Tip is currently unavailable,ทิปไม่พร้อมใช้งานในขณะนี้
+Tiped,,Đã tip,tipped,ให้ทิป
+TipTo,,cho,to,กับ
+support_title_line_chat,,{0} - THAILAND,{0} - THAILAND,{0} ไลน์
+support_title_tele,,{0} OFFICIAL,{0} OFFICIAL,{0} เทเลแกรมหลัก
+support_title_facebook,,{0} OFFICIAL,{0} OFFICIAL,{0} เพจหลัก
+support_title_line_channel,,SUPPORT CHANNEL,SUPPORT CHANNEL,ติดต่อทีมงานผ่านไลน์
+support_title_livechat,,SUPPORT LIVECHAT 24/7,SUPPORT LIVECHAT 24/7,แชทหาทีมงาน 24 ชั่วโมง
+NoData,,Phiên này không có người trúng hũ! ,Jackpot has no winners,ไม่พบข้อมูล!

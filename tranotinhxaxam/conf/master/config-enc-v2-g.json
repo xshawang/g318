@@ -1,0 +1,16 @@
+{
+    "API_URL":"https://api.g318.com/v2/",
+    "SOCKET_URL":["wss://ws01-b.g318.com", "wss://ws04-b.g318.com"],
+    "IPMaster1":"wss://m-f1.g318.com/v3/",
+    "IPMaster3":"wss://m-f2.g318.com/v3/",
+    "IPMaster6":"wss://m-f6.g318.com/v3",
+    "IPMaster7":"wss://m-f5.g318.com/",
+    "URL_TOKEN": "token",
+    "URL_CODE": "code",
+    "IS_PRODUCTION": true,
+    "LOBBY_SCENE_NAME": "LobbyNew",
+    "LOGIN_SCENE_NAME": "Login",
+    "USER_TOKEN": "user_token",
+    "IS_DECODE": false,
+    "FISH_CLIENT_TYPE":1
+}

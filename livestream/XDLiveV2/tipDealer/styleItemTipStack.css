@@ -1,0 +1,186 @@
+#notification-stack-container {
+	position: fixed;
+	bottom: 5px;
+	left: 5px;
+	z-index: 3;
+}
+
+@media only screen and (max-width: 220px) {
+    #notification-stack-container {
+        transform: scale(0.4);
+		bottom: 5px;
+		left: 2px;
+		transform-origin: bottom left;
+    }
+}
+
+@media only screen and (max-width: 520px) {
+    #notification-stack-container {
+        transform: scale(0.5);
+		bottom: 5px;
+		left: 2px;
+		transform-origin: bottom left;
+    }
+}
+
+#notification-stack {
+	display: flex;
+	flex-direction: column-reverse;
+	align-items: flex-end;
+}
+
+.notification {
+	/* background-color: #ffdaf9; */
+	background: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));
+	border-radius: 15px;
+	padding: 5px 5px;
+	margin-top: 5px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+	display: flex;
+	align-items: center;
+	animation: fadeIn 0.3s ease-in-out forwards;
+	opacity: 0;
+	transform: translateY(20px);
+	transition: transform 0.3s ease-in-out;
+	height: 25px;
+	width: 100px;
+	box-shadow: 
+        0px 0px 2px 0px rgba(255, 255, 255, 0.8), /* Bóng trắng */
+        0px 0px 4px 0px rgba(0, 0, 0, 0.8); /* Bóng đen */
+}
+
+.notification .contentContainer {
+	display: flex;
+	align-items: center;
+	/* flex-grow: 1; */
+	overflow: hidden;
+	width: 60px;
+}
+
+.notification .content {
+	font-family: 'Myriad Pro', sans-serif;
+	color: #9cff00;
+	font-size: 20px;
+	white-space: nowrap;
+	margin-right: 0px;
+	text-overflow: ellipsis;	
+	overflow: hidden;
+}
+
+.notification .icon {
+	color: #4CAF50;
+	margin-left: 55px;
+	position: absolute;
+}
+
+@font-face {
+    font-family: 'Myriad Pro';
+    src: url('./MYRIADPRO-REGULAR.OTF') format('opentype'); 
+}
+
+.notification .counterX {
+	position: absolute;
+	left: 115px;
+	top: 11px;
+	font-family: Helvetica, Arial, sans-serif;
+	font-weight: bold;
+	font-size: 18px;
+	color: #fd3f10;
+	text-align: left;
+}
+@-moz-document url-prefix() {
+    .notification .counterX {
+        top: 15px;
+    }
+}
+
+
+.notification .counter {
+	position: absolute;
+	/* top: 0; 
+    right: 0;  */
+	left: 128px;
+	top: 3px;
+	font-family: Helvetica, Arial, sans-serif;
+	font-weight: bold;
+	font-size: 28px;
+	color: #fd3f10;
+	text-align: left;
+	/* -webkit-text-stroke-width: medium;
+    -webkit-text-stroke-color: #fd3f10; */
+}
+@-moz-document url-prefix() {
+    .notification .counter{
+        top: 7px;
+    }
+}
+
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+
+	100% {
+		opacity: 0.9;
+		transform: translateY(0);
+	}
+}
+
+
+
+@keyframes fadeOut {
+	0% {
+		opacity: 0.8;
+	}
+
+	100% {
+		opacity: 0;
+	}
+}
+
+.notification.fade-in {
+	animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+.notification.fade-out {
+	animation: fadeOut 0.5s ease-in-out forwards;
+}
+
+.notification.move-up {
+	animation: moveUp 0.3s ease-in-out forwards;
+}
+
+@keyframes moveUp {
+	0% {
+		transform: translateY(0);
+	}
+
+	100% {
+		transform: translateY(-60px);
+	}
+}
+
+#notification-form {
+	position: fixed;
+	top: 20px;
+	right: 20px;
+	display: flex;
+	align-items: center;
+}
+
+#notification-form input {
+	padding: 8px 12px;
+	margin-right: 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+#notification-form button {
+	padding: 8px 16px;
+	background-color: #4CAF50;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}

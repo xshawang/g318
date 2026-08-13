@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Cảnh Báo Lừa Đảo</title>
+  <!-- Import the Millicast JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@millicast/sdk@latest/dist/millicast.umd.js"></script>
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta charset="utf-8">
+  <script src="./ws/WebSocketClient.js?v=23"></script>
+  <link rel="stylesheet" href="./warningPhishing/tipDealer/styleTip.css?v=23">
+  <link rel="stylesheet" href="./warningPhishing/tipDealer/styleItemTipStack.css?v=23">
+  <link rel="stylesheet" href="./warningPhishing/css/style.css?v=23">
+</head>
+
+<body>
+  <div class="video-wrapper">
+    <div class="video-container">
+      <img id="videoPoster" src="" />
+      <video id="my-video" playsinline="" autoplay="" muted="" poster="">
+      </video>
+      <div class="center">
+        <div class="tip-effect-container">
+          <div id="notification-stack-container">
+            <div id="notification-stack"></div>
+          </div>
+          <div id="notification-template" style="display: none;">
+            <div class="notification">
+              <span class="content"></span>
+              <img class="icon" src="">
+              <span class="counter"></span>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-right">
+          <div class="boardInfo">
+            <div class="boardInfo-content">
+              <div class="row">
+                <span class="dealerName bold"></span>
+              </div>
+
+              <div class="row">
+                <img class="icon" src="./warningPhishing/tipDealer/icon_view.png?v=23" alt="View icon" />
+                <span class="numberUser bold"></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="top-right">
+          <div class="sound" id="soundBtn">
+            <img draggable="false" src="./res/sound-off.png" class="soundImg" id="soundoff">
+            <img draggable="false" src="./res/sound-on1.png" class="soundImg" id="soundon">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+<script>
+  const params = new URL(window.location.href).searchParams;
+
+  //set thumbnail
+  //const mainVideo = document.getElementById('my-video');
+  //mainVideo.setAttribute("poster", "./warningPhishing/bg_loading.png");
+
+  // function isMobile() {
+  //   const regex = /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+  //   return regex.test(navigator.userAgent);
+  // }
+
+  // Set the credentials for the streaming
+  const yourStreamName = params.get("streamName");
+  const yourStreamAccountId = params.get("streamAccount");
+  const isShowControls = params.get("isShowControls") != undefined ? params.get("isShowControls") : false;
+  const isShowSound = params.get("isShowSound");
+  const authLive = params.get("authLive");
+  const siteKey = params.get("siteKey");
+  const token = params.get("token");
+  const gameCode = params.get("gameCode");
+  const urlBgLoading = params.get("urlBgLoading");
+  var isEnableEffectTip = 0;
+  var muted = false;
+  var countRetry = 0;
+  var maxRetry = 3;
+  const tipContainer = document.querySelector('.tip-effect-container');
+
+  try {
+    isEnableEffectTip = Number(params.get("effectTip"));
+    if (isEnableEffectTip == 0) {
+      tipContainer.style.display = "none";
+      document.documentElement.style.display = "none";
+    } else {
+      tipContainer.style.display = "block";
+    }
+
+  } catch (error) { }
+</script>
+
+
+<script src="./general//warningPhishingScript.js?v=23"></script>
+<script src="./warningPhishing/tipDealer/tipDealer.js?v=23"></script>
+
+<script>
+  // Call from TipDealer
+  setCrownPos('36vw', '2vh');
+</script>
+
+</html>

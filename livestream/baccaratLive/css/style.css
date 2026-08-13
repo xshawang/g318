@@ -1,0 +1,216 @@
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    user-select: none;
+    background-color: black;
+}
+
+video {
+    width: 100%;
+    height: auto;
+    /* object-fit: cover; */
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center; /* Căn giữa dọc */
+    height: 100vh; /* Chiếm toàn bộ chiều cao màn hình */
+    background-color: black; /* Màu nền (tùy chọn) */
+}
+
+/* Đảm bảo video không vượt quá màn hình */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+
+.top-right{
+    display: none;
+}
+
+.bottom-score-property{
+    display: none;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    bottom: 10px; 
+    width: calc((170 / 1920) * 100vw);
+    height: calc((170 / 1920) * 100vw);
+    z-index: 999;
+}
+
+.bottom-score-player{
+    left: 20%;
+}
+
+.bottom-score-banker {
+    right: 20%;
+}
+
+.score-group {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.rotating-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    animation: spin 2s linear infinite;
+    z-index: 0; /* ở dưới */
+}
+
+/* Keyframe xoay */
+@keyframes spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@font-face {
+  font-family: 'SVNFranko';
+  src: url('SVNFranko.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'MyriadPro';
+    src: url('./../../res/Fonts/MyriadProRegular.ttf') format('truetype');
+}
+
+.gradient-text {
+    font-family: 'SVNFranko';
+    font-size: calc((120 / 1920) * 100vw);;
+    font-weight: bold;
+    background: linear-gradient(#FEFEA4, #F5C05D);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 0.05px #E77000;
+    transform: none; 
+    z-index: 1; /* nằm trên */
+    position: relative;
+    transform: translateY(-3px);
+}
+
+
+@media only screen and (max-width: 761px){
+    .top-right{
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 999;
+    }
+    .sound{
+        margin-left: auto; 
+        margin-right: 0;
+        margin-top: 5px;
+        width: 5vw;
+        position: relative;
+    }
+    .sound .soundImg{
+        display: none;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    .top-right .boardInfo{
+        position: relative;
+        /* background-color: rgba(0, 0, 0, 0.6); */
+        background-color: #3C3631;
+        border-radius: 5px;
+        min-width: 12vw;
+        height: 5.5vw;
+    }
+    .top-right .bgDealerName{
+        position: relative;
+        width: 153px;
+        height: 44px;
+        object-fit: cover;
+        top: unset;
+        left: unset;
+        border-radius: 5px;
+    }
+    .boardInfo-content{
+        font-family: 'MyriadPro';
+        position: relative;
+        top: 5%;
+        left: 0;
+        color: #FFEBB1;
+        z-index: 2;
+        padding: 0.7vw;
+        font-size: 2.3vw;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        justify-content: center;
+    }
+    .boardInfo-content p{
+        margin: 0px;
+        line-height: 1;
+        white-space: nowrap;
+        text-align: left;
+    }
+    .boardInfo-content .sessionId{
+        color: white
+    }
+
+    .boardInfo-content .dealerName{
+        color: #FF9500;
+        position: relative;
+        left: unset;
+        top: unset;
+        text-transform: uppercase;
+        line-height: 0vw;
+        font-size: 2.3vw;
+        text-align: left;
+    }
+
+    .video-container {
+        overflow: hidden;
+    }
+    video{
+        transform: scale(2.15) translate(0px, -46px);
+        transform-origin: center top;
+    }
+
+    .bottom-score-property{
+        display: flex;
+    }
+}
+
+@media only screen and (max-width: 455px){
+    video{
+        transform: scale(2.0) translate(0px, -21px);
+        transform-origin: center top;
+    }
+
+    .bottom-score-property{
+        display: flex;
+    }
+}
+

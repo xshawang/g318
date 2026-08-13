@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Xóc Dĩa Live</title>
+  <!-- Import the Millicast JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@millicast/sdk@latest/dist/millicast.umd.js"></script>
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta charset="utf-8">
+  <script src="./ws/WebSocketClient.js?v=1"></script>
+  <link rel="stylesheet" href="./XDLiveV2/tipDealer/styleTip.css?v=28">
+  <link rel="stylesheet" href="./XDLiveV2/tipDealer/styleItemTipStack.css?v=27">
+  <link rel="stylesheet" href="./XDLiveV2/css/style.css?v=31">
+</head>
+
+<body>
+  <div class="video-wrapper">
+    <div class="video-container">
+      <video id="my-video" playsinline="" autoplay="" muted="" poster="">
+      </video>
+      <div class="chanle">
+        <img class="icon" src="./XDLiveV2/CHAN.png" alt="chan">
+        <img class="icon" src="./XDLiveV2/LE.png" alt="le">
+      </div>
+
+      <div class="tip-effect-container">
+        <div id="notification-stack-container">
+          <div id="notification-stack"></div>
+        </div>
+        <div id="notification-template" style="display: none;">
+          <div class="notification">
+            <span class="content"></span>
+            <img class="icon" src="">
+            <span class="counter"></span>
+          </div>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="boardInfo">
+          <!-- <img class="bgDealerName" src="./tipDealer/boardDealerName@2x.png"> -->
+          <div class="boardInfo-content">
+            <p>ID: <span class="sessionId bold">#</span></p>
+            <p><span class="dealerName bold">.</span></p>
+          </div>
+
+        </div>
+        <div class="sound" id="soundBtn">
+          <img draggable="false" src="./res/sound-off.png" class="soundImg" id="soundoff">
+          <img draggable="false" src="./res/sound-on1.png" class="soundImg" id="soundon">
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</body>
+
+<script>
+  const params = new URL(window.location.href).searchParams;
+
+  //set thumbnail
+  const mainVideo = document.getElementById('my-video');
+  if (isMobile()) {
+    mainVideo.setAttribute("poster", "./XDLiveV2/thumbMobi.png");
+  }
+
+  function isMobile() {
+    const regex = /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+    return regex.test(navigator.userAgent);
+  }
+
+  // Set the credentials for the streaming
+  const yourStreamName = params.get("streamName");
+  const yourStreamAccountId = params.get("streamAccount");
+  const streamToken = params.get("streamToken");
+  const isShowControls = params.get("isShowControls") != undefined ? params.get("isShowControls") : false;
+  const isShowSound = params.get("isShowSound");
+
+  //console.warn("streamToken", streamToken);
+  var isEnableEffectTip = 0;
+  var urlWsTip = "";
+  var cmdChatTip = 0;
+  var zoneName = params.has("zoneName") ? params.get("zoneName") : "MiniGame2";
+  var token = params.get("token");
+  var muted = false;
+  //console.warn("token", token);
+
+  const tipContainer = document.querySelector('.tip-effect-container');
+
+  try {
+    isEnableEffectTip = Number(params.get("effectTip"));
+    if (isEnableEffectTip == 0) {
+      tipContainer.style.display = "none";
+      document.documentElement.style.display = "none";
+    } else {
+      tipContainer.style.display = "block";
+    }
+    urlWsTip = params.get("urlWsTip");
+    cmdChatTip = Number(params.get("cmdChatTip"));
+    if (urlWsTip == null || urlWsTip == undefined) {
+      urlWsTip = "";
+    }
+    if (cmdChatTip == NaN || cmdChatTip == null || cmdChatTip == undefined) {
+      cmdChatTip = 0;
+    }
+  } catch (error) { }
+  cmdChatTip = 16008;
+  var dealerContainer = document.querySelector('.boardInfo');
+</script>
+
+<script type="module">
+  function sendMessage(message) {
+    if (window.isNative) {
+        //android or ios
+        document.location = 'Abc123://' + JSON.stringify(message);
+    } else {
+        // browser, send a message to cocos
+        window.parent.postMessage(message, "*")
+    }
+  }
+  var videoLoaded = false;
+  
+  function onVolumeChange() {
+    if (video.muted || video.volume === 0) {
+      soundOn.style.display = "none";
+      soundOff.style.display = "block";
+      muted = true;
+    } else {
+      soundOff.style.display = "none";
+      soundOn.style.display = "block";
+      muted = false;
+    }
+    sendMessage({ type: 'onVolumeChange', data: { muted: muted } });
+    //console.log("millicast - onVolumeChange" + (muted ? "off" : "on"));
+  }
+
+  var soundOff = document.getElementById("soundoff");
+  soundOff.addEventListener("click", () => {
+    if (isShowSound === 'false') {
+      return;
+    }
+    video.muted = false;
+    onVolumeChange();
+    //console.log("millicast - soundOff");
+  })
+
+  var soundOn = document.getElementById("soundon");
+  soundOn.addEventListener("click", () => {
+    if (isShowSound === 'false') {
+      return;
+    }
+    video.muted = true;
+    onVolumeChange();
+    //console.log("millicast - soundOn");
+  })
+
+  if (isShowSound === 'false') {
+    soundOn.style.display = "none";
+    soundOff.style.display = "none";
+  }
+
+  // Get media element
+  let video = document.getElementById('my-video')
+  video.controls = isShowControls;
+  video.addEventListener('canplay', function () {
+    setTimeout(() => {
+      // have sound
+      const params = new URL(window.location.href).searchParams;
+      let enableSound = params.get("enableSound");
+
+      if (enableSound) {
+        //console.warn("🛑 Video was muted!");
+        soundOff.click();
+      }
+      else {
+        //console.warn("🛑 Video was unmuted!");
+        soundOn.click();
+      }
+
+      if (video.paused) {
+        //console.warn("🛑 Video was paused after unmute attempt!");
+        video.muted = true;
+        video.play();
+        onVolumeChange();
+        sendMessage({ type: 'videoPaused', data: { message: 'paused' } });
+        videoLoaded = true;
+      }
+      else {
+        //console.warn("🛑 Video was playing after unmute attempt!");
+        sendMessage({ type: 'videoPaused', data: { message: 'playing' } });
+        videoLoaded = true;
+      }
+    }, 100);
+  });
+  const videoContainer = document.querySelector('.video-container')
+
+  function isIOSWebView() {
+      const regex = /webOS|iPhone|iPad|iPod/i;
+      return regex.test(navigator.userAgent);
+  }
+  if(isIOSWebView()){
+    videoContainer.style.width = "calc(100vw + 2px)"; // cheat ios webview
+  }
+
+  // Define callback for generate new token
+  const tokenGenerator = () => millicast.Director.getSubscriber({
+    streamName: yourStreamName,
+    streamAccountId: yourStreamAccountId,
+    subscriberToken: streamToken
+  })
+
+  // Create a new instance
+  const millicastView = new millicast.View(yourStreamName, tokenGenerator)
+  millicastView.on("track", (event) => {
+    //console.log("millicast - track", event);
+    if (event.track.kind === 'video' || event.track.kind === 'audio') {
+      addStream(event.streams[0])
+    }
+  });
+
+  millicastView.on('active', () => {
+    //console.log('✅ Stream đang hoạt động');
+  });
+
+  millicastView.on('inactive', () => {
+    //console.log('🛑 Stream đã dừng');
+    if (videoLoaded) {
+      sendMessage({ type: 'videoPaused', data: { message: 'paused' } });
+    }
+  });
+
+  millicastView.on('viewercount', (event) => {
+    //console.log('👥 Viewer count:', event);
+  });
+
+  // Start connection to publisher
+  try {
+    await millicastView.connect()
+    setTimeout(() => {
+      videoContainer.style.display = "flex";
+      video.play();
+      //console.log('millicast - play')
+    }, 150);
+
+  } catch (e) {
+    //console.log('millicast - Connection failed, handle error', e)
+     sendMessage({ type: 'millicast', data: { message: 'failed' } });
+  }
+
+  const addStream = (stream) => {
+    //console.log("millicast - addStream");
+    video.id = stream.id;
+
+    //If we already had a a stream
+    if (video.srcObject) {
+      //console.log("millicast - video has source");
+      //Create temporal video element and switch streams when we have valid data
+      const tmp = video.cloneNode(true);
+      //Override the muted attribute with current muted state
+      tmp.muted = true;//video.muted;
+      //Set same volume
+      tmp.volume = video.volume;
+      //Set new stream
+      tmp.srcObject = stream;
+      //Replicate playback state
+      if (video.playing) {
+        try { tmp.play(); } catch (e) { }
+      } else if (video.paused) {
+        try { tmp.paused(); } catch (e) { }
+      }
+      //window.parent.postMessage({ type: 'videoPaused', data: { message: 'paused' } }, '*');
+      //Replace the video when media has started playing
+      tmp.addEventListener('loadedmetadata', (event) => {
+        video.parentNode.replaceChild(tmp, video);
+        //Pause previous video to avoid duplicated audio until the old PC is closed
+        try { video.pause(); } catch (e) { }
+        //If it was in full screen
+        if (document.fullscreenElement == video) {
+          try { document.exitFullscreen(); tmp.requestFullscreen(); } catch (e) { }
+        }
+        //If it was in picture in picture mode
+        if (document.pictureInPictureElement == video) {
+          try { document.exitPictureInPicture(); tmp.requestPictureInPicture(); } catch (e) { }
+        }
+        //Replace js objects too
+        video = tmp;
+      });
+    } else {
+      //console.log("millicast - video don't have source");
+      video.srcObject = stream;
+    }
+  };
+  function isAndroidWebView() {
+    return /Android/i.test(navigator.userAgent);
+  }
+
+  if (isAndroidWebView()) {
+    let wasPlaying = false;
+    document.addEventListener('visibilitychange', function () {
+      const videos = document.querySelectorAll('video, audio');
+
+      if (document.hidden) {
+        //console.log("millicast - pause");
+        videos.forEach(media => {
+          if (!media.paused) {
+            wasPlaying = true;
+            media.muted = true; // Ensure muted state
+          }
+        });
+      } else {
+        if (wasPlaying) {
+          //console.log("millicast - play");
+          videos.forEach(media => {
+            media.muted = muted; // Unmute when coming back
+            // media.play().catch(e => {
+            //   //console.warn('Play failed:', e);
+            // });
+          });
+          wasPlaying = false;
+        }
+      }
+    });
+  }
+</script>
+
+<!-- <script src="./tipDealer/effectTipStack.js?v=1"></script> -->
+<script src="./XDLiveV2/tipDealer/tipDealer.js?v=27"></script>
+
+</html>

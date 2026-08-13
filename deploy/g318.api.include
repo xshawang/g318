@@ -1,0 +1,532 @@
+# ==========================================
+# Go88 Backend API Proxy Configuration
+# 67 endpoints -> go88-gateway (127.0.0.1:8090)
+# Prefix: /api/user
+# ==========================================
+
+# ==========================================
+# Go88FaceController - User Auth (7)
+# ==========================================
+location = /verify/index.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/verify/index.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /user/register.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/user/register.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /user/login.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/user/login.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /user/logout.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/user/logout.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /user/update.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/user/update.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/verifytoken.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/verifytoken.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /user/kyc.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/user/kyc.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88FaceController - Lobby Core (10)
+# ==========================================
+location = /lobby/info.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/lobby/info.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/game-act {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/game-act;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+location = /gwms/v1/collect-device.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/collect-device.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/totp/info.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/totp/info.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/totp/confirm.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/totp/confirm.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/u/history-retention.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/u/history-retention.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /quest/install.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/quest/install.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /quest.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/quest.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/game-fav/list {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/game-fav/list;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/rank.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/rank.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/get-device-info.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/get-device-info.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88FaceController - Wallet (2)
+# ==========================================
+location = /gwms/v1/safe/load.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/safe/load.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /gwms/v1/safe/transfer.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/gwms/v1/safe/transfer.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88FaceController - Payment (20)
+# ==========================================
+location = /inbox/count.aspx {
+    proxy_pass http://127.0.0.1:8090/api/user/inbox/count.aspx;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/switchboard {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/switchboard;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/mainte {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/mainte;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/np {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/np;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/np/processing {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/np/processing;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/history {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/history;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/ewallet/status {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/ewallet/status;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/ewallet/order {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/ewallet/order;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/crypto/d/status {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/crypto/d/status;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /payment/chkinvdoc {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/chkinvdoc;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /pm/invvp {
+    proxy_pass http://127.0.0.1:8090/api/user/pm/invvp;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# Payment with path variable {platform} (8 regex locations)
+location ~ ^/payment/banks/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/banks/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/bw/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/bw/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/card/avaiable/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/card/avaiable/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/card/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/card/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/cards/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/cards/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/cryplv/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/cryplv/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/ubv2/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/ubv2/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location ~ ^/payment/usr/updu/([^/]+)$ {
+    proxy_pass http://127.0.0.1:8090/api/user/payment/usr/updu/$1;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Static Resources (3)
+# ==========================================
+location = /banner/btnmapping.csv {
+    proxy_pass http://127.0.0.1:8090/api/user/banner/btnmapping.csv;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /banner/LocalizeAll.csv {
+    proxy_pass http://127.0.0.1:8090/api/user/banner/LocalizeAll.csv;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /livestream/warningphishinglive.html {
+    proxy_pass http://127.0.0.1:8090/api/user/livestream/warningphishinglive.html;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - P2P Exchange (前缀匹配，覆盖所有 /exchange/api/v1/* 接口)
+# ==========================================
+location ^~ /exchange/api/v1/ {
+    proxy_pass http://127.0.0.1:8090/api/user/exchange/api/v1/;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - KYC Gateway (1)
+# ==========================================
+location = /api/giftpro/get-url {
+    proxy_pass http://127.0.0.1:8090/api/user/api/giftpro/get-url;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Jackpot (2)
+# ==========================================
+location = /glms/v1/jp {
+    proxy_pass http://127.0.0.1:8090/api/user/glms/v1/jp;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /jackpot/current-jackpot {
+    proxy_pass http://127.0.0.1:8090/api/user/jackpot/current-jackpot;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Tracking (1)
+# ==========================================
+location = /trackms/api/ua {
+    proxy_pass http://127.0.0.1:8090/api/user/trackms/api/ua;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Site Config (5)
+# ==========================================
+location = /8go88.json {
+    default_type application/json;
+    return 200 '{"siteName":"GO88","domain":"play.g318.com","apiDomain":"api.g318.com","payDomain":"play.g318.com","wsDomain":"wss://ws01-b.g318.com","cdnDomain":"play.g318.com","version":"3.18.0","recaptchaKey":"6LcRfskaAAAAAPLbAdyH3WCygmXJ4KWietpBc_UA","supportUrl":"https://t.me/go88support","maintenance":false}';
+}
+
+location = /complete/search {
+    proxy_pass http://127.0.0.1:8090/api/user/complete/search;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /sw/collect {
+    proxy_pass http://127.0.0.1:8090/api/user/sw/collect;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /cdn-cgi/rum {
+    proxy_pass http://127.0.0.1:8090/api/user/cdn-cgi/rum;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /cdn-cgi/speculation {
+    proxy_pass http://127.0.0.1:8090/api/user/cdn-cgi/speculation;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Game Token Auth (1)
+# ==========================================
+location = /v2/auth/token/login {
+    proxy_pass http://127.0.0.1:8090/api/user/v2/auth/token/login;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+# ==========================================
+# Go88ThirdController - Live Stream (2)
+# ==========================================
+location = /api/director/subscribe {
+    proxy_pass http://127.0.0.1:8090/api/user/api/director/subscribe;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+
+location = /api/v3/auth/verify {
+    proxy_pass http://127.0.0.1:8090/api/user/api/v3/auth/verify;
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}

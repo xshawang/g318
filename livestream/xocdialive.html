@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Xóc Đĩa Live</title>
+    <style>
+        html,
+        body {
+            width: 100vw;
+            height: 100vh;
+            margin: 0;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            -o-user-select: none;
+            user-select: none;
+            background-color: black;
+        }
+
+        .full-height {
+            height: 100%;
+        }
+
+        /* img {
+            position: absolute;
+            right: 2vw;
+            top: 2vh;
+            z-index: 1;
+            width: 18vw;
+            height: auto;
+        } */
+
+        #soundon {
+            position: absolute;
+            left: 91vw;
+            top: 86vh;
+            width: 6vw;
+            z-index: 4;
+            height: auto;
+            background-color: transparent;
+            border: none;
+            display: none;
+        }
+
+        #soundoff {
+            position: absolute;
+            left: 91vw;
+            top: 86vh;
+            width: 6vw;
+            z-index: 4;
+            height: auto;
+            background-color: transparent;
+            border: none;
+            display: none;
+        }
+
+        .animate-character {
+            text-transform: uppercase;
+            color: #ffffff;
+            z-index: 5;
+            text-align: right;
+            width: 100%;
+            position: absolute;
+            font-size: 2vw;
+            top: 98vh;
+            left: 49.5vw;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta charset="utf-8">
+    <script src="./ws/WebSocketClient.js?v=51"></script>
+    <link rel="stylesheet" href="./tipDealer/styleTip.css?v=54">
+    <!-- <link rel="stylesheet" href="./tipDealer/styleItemTipStack.css?v=50"> -->
+</head>
+
+<body>
+    <div id="playerDiv" class="full-height" style="overflow: hidden; position: relative; background-color: black;">
+    </div>
+    <video id="h5live-playerDiv" playsinline="playsinline" webkit-playsinline
+        style="background-color: black; width: 100%; height: 100%; position: absolute; left: 50%; top: 50%; margin-right: -50%; transform: translate(-50%, -50%) scaleX(1) scaleY(1) rotate(0deg);"></video>
+    <div class="boardDealerName" style="visibility:hidden">
+        <img class="bgDealerName" src="./tipDealer/boxTipDl.png">
+        <h1 class="dealerName">.</h1>
+    </div>
+    <div class="tip-effect-container">
+
+        <!-- <div id="notification-stack-container">
+            <div id="notification-stack"></div>
+        </div> -->
+
+        <!-- <div id="notification-template" style="display: none;">
+            <div class="notification">
+                <div class="contentContainer">
+                    <span class="content"></span>
+                </div>
+                <img class="icon" src="./tipDealer/hoa_hong.png">
+                <div>
+                    <span class="counterX"></span>
+                    <span class="counter"></span>
+                </div>
+            </div>
+        </div> -->
+        <!-- <div id="notification-form">
+            <input type="text" id="notification-name" placeholder="Enter notification name">
+            <input type="text" id="notification-icon" placeholder="Enter notification icon">
+            <button id="add-notification-btn">Add Notification</button>
+            <button id="add-notification-btn2">Add Notification2</button>
+        </div> -->
+    </div>
+
+    <div id="blocktouch-playerDiv"
+        style="width: 100%; height: 100%; position: absolute; left: 50%; top: 50%; margin-right: -50%; transform: translate(-50%, -50%); z-index: 2">
+    </div>
+    <!-- <img src="logo.png"> -->
+    <img draggable="false" src="/livestream/res/sound-off.png" id="soundoff" onclick="soundOn()">
+    <img draggable="false" src="/livestream/res/sound-on1.png" id="soundon" onclick="soundOff()">
+    <div class='animate-character' id="myip"></div>
+</body>
+
+<script src="https://demo.nanocosmos.de/nanoplayer/api/release/nanoplayer.4.min.js"></script>
+<script>
+    var player;
+    var middleViewEl;
+    var defaultUrl = "rtmp://bintu-splay.nanocosmos.de/splay";
+    var defaultServer = {
+        "websocket": "wss://bintu-h5live-secure.nanocosmos.de/h5live/authstream",
+        "hls": "https://bintu-h5live-secure.nanocosmos.de/h5live/authhttp/playlist.m3u8"
+    };
+    var isPlaying = false;
+    var isMute = true;
+    var ip = "";
+    var showIP = true;
+    var countRetry = 0;
+    var maxRetry = 3;
+    var authLiveUrl = "https://apistream-authen.stgame.win/api/v2/auth/verify";
+
+    var params = new URL(window.location.href).searchParams;
+    var token = params.get("token");
+    var enableSound = params.get("enableSound");
+    var authLive = params.get("authLive");
+
+    var isEnableEffectTip = 0;
+    var urlWsTip = "";
+    var cmdChatTip = 0;
+    var siteKey = "";
+    var zoneName = params.has("zoneName") ? params.get("zoneName") : "MiniGame2";
+
+    try {
+        isEnableEffectTip = Number(params.get("effectTip"));
+        urlWsTip = params.get("urlWsTip");
+        cmdChatTip = Number(params.get("cmdChatTip"));
+
+        if (isEnableEffectTip == NaN || isEnableEffectTip == null || isEnableEffectTip == undefined) {
+            isEnableEffectTip = 0;
+        }
+        if (urlWsTip == null || urlWsTip == undefined) {
+            urlWsTip = "";
+        }
+        if (cmdChatTip == NaN || cmdChatTip == null || cmdChatTip == undefined) {
+            cmdChatTip = 0;
+        }
+    } catch (error) { }
+
+    try {
+        siteKey = params.get("siteKey");
+        if (siteKey == null || siteKey == undefined) {
+            siteKey = "";
+        }
+    } catch (error) { }
+
+    var config = {
+        "source": {
+            "entries": [
+                {
+                    "h5live": {
+                        "server": defaultServer,
+                        "rtmp": {
+                            "url": defaultUrl,
+                            "streamname": ""
+                        },
+                        "security": {
+                            "jwtoken": ""
+                        }
+                    }
+                }
+            ]
+        },
+        "playback": {
+            "autoplay": true,
+            "automute": true,
+            "muted": true,
+            "faststart": true
+        },
+        "style": {
+            "displayMutedAutoplay": false,
+            "controls": false,
+            "fullScreenControl": false,
+            "interactive": true
+        },
+        "events": {
+            "onSwitchStreamSuccess": function (e) {
+                //console.log(e);
+            },
+            "onReady": function (e) {
+                //console.log(e);
+
+                middleViewEl = document.getElementById('middleView-playerDiv');
+                middleViewEl.ontouchmove = function (event) {
+                    event.preventDefault();
+                }
+
+                setSizePlayer();
+            },
+            "onPlay": function (e) {
+                //console.log(e);
+
+                // middleViewEl.style.left = "95%";
+                // middleViewEl.style.top = "91%";
+                // middleViewEl.style.width = "7vw";
+                // middleViewEl.style.height = "7vw";
+
+                if (isMute) {
+                    setSoundOffEl();
+                    if (enableSound == null || enableSound == undefined || enableSound == "true") {
+                        soundOffEl.click();
+                    }
+                } else {
+                    setSoundOnEl();
+                }
+
+                isPlaying = true;
+                setSizePlayer();
+            },
+            "onLoading": function (e) {
+                //console.log(e);
+            },
+            "onStartBuffering": function (e) {
+                //console.log(e);
+            },
+            "onStopBuffering": function (e) {
+                //console.log(e);
+
+                // middleViewEl.style.width = "7vw";
+                // middleViewEl.style.height = "7vw";
+            },
+            "onMute": function (e) {
+                //console.log(e);
+
+                if (isPlaying) {
+                    setSoundOffEl();
+                }
+
+                isMute = true;
+            },
+            "onUnmute": function (e) {
+                //console.log(e);
+
+                if (isPlaying) {
+                    setSoundOnEl();
+                }
+
+                isMute = false;
+            },
+            "onPause": function (e) {
+                //console.log(e);
+
+                hideSoundEl();
+                if (e.data != null && e.data != undefined && e.data.reason != null && e.data.reason != undefined && e.data.reason !== "playbacksuspended" && e.data.reason !== "interactionrequired") {
+                    window.location.reload();
+                }
+                isPlaying = false;
+            }
+        }
+    };
+
+    function verifyToken() {
+        var xhttp = new XMLHttpRequest();
+        xhttp.onreadystatechange = function () {
+            if (this.readyState == 4 && this.status == 200) {
+                let result = JSON.parse(this.response);
+                let streamId = result.streamId;
+                let jwtoken = result.token;
+
+                if (jwtoken != null && jwtoken != undefined) {
+                    config.source.entries[0].h5live.security.jwtoken = jwtoken;
+                }
+
+                if (streamId != null && streamId != undefined) {
+                    config.source.entries[0].h5live.rtmp.streamname = streamId;
+                }
+                else {
+                    config.source.entries[0].h5live.rtmp.streamname = "XpjSI-1xObL";
+                }
+
+                player = new NanoPlayer("playerDiv");
+                player.setup(config).then(function (config) {
+                    // console.log("setup success");
+                    // console.log("config: " + JSON.stringify(config, undefined, 4));
+
+                    // var controlsEl = document.getElementById('controls-playerDiv');
+                    // controlsEl.ontouchmove = function(event){
+                    //     event.preventDefault();
+                    // }
+
+                }, function (error) {
+                    // alert(error.message);
+                });
+
+                ip = result.ip;
+                if (ip != null && ip != undefined && showIP) {
+                    document.getElementById('myip').innerHTML = ip;
+                }
+            }
+        };
+        xhttp.onerror = function () {
+            setTimeout(function () {
+                retryVerifyToken();
+            }, 500);
+        };
+        xhttp.ontimeout = function () {
+            setTimeout(function () {
+                retryVerifyToken();
+            }, 500);
+        };
+        xhttp.open("POST", authLiveUrl, true);
+        xhttp.setRequestHeader("Content-type", "application/json");
+        xhttp.send(JSON.stringify({ "site": siteKey, "token": token, "gameCode": "xd" }));
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        if (authLive != null && authLive != undefined) {
+            authLiveUrl = authLive;
+        }
+        verifyToken();
+    });
+
+    var playerEl = document.getElementById("playerDiv");
+
+    var videoEl = document.getElementById('h5live-playerDiv');
+    videoEl.ontouchmove = function (event) {
+        event.preventDefault();
+    }
+
+    var blocktouchEl = document.getElementById('blocktouch-playerDiv');
+    blocktouchEl.ontouchmove = function (event) {
+        event.preventDefault();
+    }
+
+    blocktouchEl.ontouchstart = function (event) {
+        event.preventDefault();
+    }
+
+    var soundOffEl = document.getElementById("soundoff");
+    soundOffEl.ontouchmove = function (event) {
+        event.preventDefault();
+    }
+
+    var soundOnEl = document.getElementById("soundon");
+    soundOnEl.ontouchmove = function (event) {
+        event.preventDefault();
+    }
+
+    function soundOn() {
+        player.unmute();
+    }
+
+    function soundOff() {
+        player.mute();
+    }
+
+    function setSoundOnEl() {
+        soundOffEl.style.display = "none";
+        soundOnEl.style.display = "block";
+    }
+
+    function setSoundOffEl() {
+        soundOffEl.style.display = "block";
+        soundOnEl.style.display = "none";
+    }
+
+    function hideSoundEl() {
+        soundOffEl.style.display = "none";
+        soundOnEl.style.display = "none";
+    }
+
+    function retryVerifyToken() {
+        countRetry++;
+        if (countRetry <= maxRetry) {
+            verifyToken();
+        }
+    }
+
+    function setSizePlayer() {
+        playerEl.style.width = "100%";
+        playerEl.style.height = "100%";
+    }
+
+</script>
+
+<!-- <script src="./tipDealer/effectTipStack.js?v=50"></script> -->
+<script src="./tipDealer/tipDealer.js?v=63"></script>
+
+</html>
