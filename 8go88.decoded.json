@@ -84,9 +84,9 @@
   "app_info": {
     "app_id": "go88com",
     "brandCode": "bc114102",
-    "download_url": "https://g318.com",
+    "download_url": "https://flfa.store",
     "env": "live",
-    "host_url": "https://play.g318.com",
+    "host_url": "https://play.flfa.store",
     "listDomains": [
       "go88.new",
       "go88s.win"
@@ -459,7 +459,7 @@
         "gameCode": "103-bc",
         "gameName": "BauCuaLive",
         "siteKey": 3550581795,
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/preprod/livestream/baucualive.html?v=1&streamAccount=G4BpH3&streamName=sDc1664Gl0dBeCSt693&isShowSound=true",
         "urlMobileBackground": "BgLiveStream_BCLST.jpg?v=1002"
       },
@@ -468,7 +468,7 @@
         "delay": 0,
         "gameName": "XDLive",
         "siteKey": 3550581795,
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v4/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v4/auth/verify",
         "urlHtml": "/livestream/xocdialive.html?v=73"
       },
       "vgmn_110": {
@@ -476,7 +476,7 @@
         "delay": 0,
         "gameName": "TXLive",
         "siteKey": 3550581795,
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v4/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v4/auth/verify",
         "urlHtml": "/livestream/taixiulivepre.html?v=5"
       },
       "vgmn_111": {
@@ -499,7 +499,7 @@
           "height": 423,
           "width": 752
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlBackground": "BgLiveStream_XDST.jpg",
         "urlHtml": "/livestream/xocdialivev2.html?v=24&streamAccount=G4BpH3&streamName=4Dg136rGt0hX3D0SrTStidm&isShowSound=true",
         "urlMobileBackground": "BgLiveStream_XDST.jpg"
@@ -523,7 +523,7 @@
           "height": 423,
           "width": 752
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/taixiustlive.html?v=1&streamAccount=G4BpH3&streamName=oD51x6hGe0dTvXrS0TStn0p&isShowSound=true",
         "urlMobileBackground": "BgLiveStream_TXLST.jpg"
       },
@@ -533,7 +533,7 @@
         "gameCode": "sb",
         "gameName": "SicboLive",
         "siteKey": 3550581795,
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/sicbolive.html?v=4&streamAccount=G4BpH3&streamName=cDn1n64Gz0qSaBStomz&isShowSound=true"
       },
       "vgmn_115": {
@@ -557,7 +557,7 @@
           "height": 646.9,
           "width": 1150
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/warningphishinglive.html?v=22&streamAccount=G4BpH3&streamName=dDa1m6xGm02DjOxMxNmE5WStqlz&isShowSound=true"
       },
       "vgmn_888": {
@@ -575,7 +575,7 @@
           "height": 428,
           "width": 760
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/baccaratlive.html?v=4&streamAccount=G4BpH3&streamName=pDh1y6iGn0kBcClRSt5ev&isShowSound=true",
         "urlMobileBackground": "BgLiveStream_Baccarat.jpg"
       },
@@ -599,7 +599,7 @@
           "height": 428,
           "width": 760
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/dragontigerlive.html?v=3&streamAccount=G4BpH3&streamName=vD71w6dGh0wRaHSta54&isShowSound=true",
         "urlMobileBackground": "BgLiveStream_RHLST.jpg"
       },
@@ -631,14 +631,14 @@
           "height": 240,
           "width": 357
         },
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "urlHtml": "/livestream/idolLive.html?v=3&streamAccount=G4BpH3&streamName=tDr1r6fGc0yIvdto7lSthpc&isShowSound=true"
       }
     },
     "siteKey": 3550581795,
     "siteKeyTXLive": 3550581795,
     "siteKeyXDLive": 3550581795,
-    "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v4/auth/verify",
+    "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v4/auth/verify",
     "urlCustomLiveGames": [
       {
         "defaultToken": "\"\"",
@@ -655,8 +655,8 @@
         ],
         "isSubProtocol": false,
         "siteKey": 3550581795,
-        "url": "wss://mynisketgw.g318.com/websocket",
-        "urlApiAuthLive": "https://authenstreamapi.g318.com/api/v3/auth/verify",
+        "url": "wss://mynisketgw.flfa.store/websocket",
+        "urlApiAuthLive": "https://authenstreamapi.flfa.store/api/v3/auth/verify",
         "zoneName": "MiniGame3"
       },
       {
@@ -664,13 +664,13 @@
           "vgmn_109",
           "vgmn_110"
         ],
-        "url": "wss://mynisketgw.g318.com/websocket",
+        "url": "wss://mynisketgw.flfa.store/websocket",
         "zoneName": "MiniGame2"
       }
     ],
     "urlNotifyTXLive": "/glms/v1/notify/taixiu?platform_id=g8&gid=vgmn_110",
-    "urlSocketLiveGames": "wss://mynylifes.g318.com/websocket_live",
-    "urlSoiCau": "wss://gemsdatapi.g318.com",
+    "urlSocketLiveGames": "wss://mynylifes.flfa.store/websocket_live",
+    "urlSoiCau": "wss://gemsdatapi.flfa.store",
     "urlTXLivestream": "/livestream/taixiulivepre.html",
     "urlXDLivestream": "/livestream/xocdialivepre.html",
     "urlXDV2Livestream": "/livestream/xocdialivev2.html?v=9&streamAccount=G4BpH3&streamName=D16_S3-7_G0_XD_Stream&isShowSound=true",
@@ -3418,11 +3418,11 @@
       ]
     }
   },
-  "cryptoSuppport": "https://pmbodergw.g318.com/usr/updu",
+  "cryptoSuppport": "https://pmbodergw.flfa.store/usr/updu",
   "dagaLiveConfig": {
-    "apiChatWSS": "wss://trat.g318.com/chatapp/rawsocket",
-    "apiHomeService": "https://cofibeui.g318.com",
-    "apiVideoJS": "https://vuivita.g318.com"
+    "apiChatWSS": "wss://trat.flfa.store/chatapp/rawsocket",
+    "apiHomeService": "https://cofibeui.flfa.store",
+    "apiVideoJS": "https://vuivita.flfa.store"
   },
   "deleteLSCConfig": {
     "defaultIndexDeleteLSC": 2,
@@ -3523,7 +3523,7 @@
     "info": "/gwms/v1/totp/info.aspx",
     "iosURL": "https://apps.apple.com/us/app/eauthenticator/id6737508124",
     "register": "/gwms/v1/otp/register.aspx",
-    "result": "https://otpapigw.g318.com/gwms/v2/totp/otp/result.aspx",
+    "result": "https://otpapigw.flfa.store/gwms/v2/totp/otp/result.aspx",
     "unbind": "/gwms/v1/otp/totp/unbind.aspx",
     "webURL": "https://authen.ekyc.com/"
   },
@@ -3566,11 +3566,11 @@
   },
   "fgIDConfig": {
     "pathInternals": [
-      "https://prebordergwpm.g318.com",
-      "https://pmbodergw.g318.com",
-      "https://play.g318.com",
-      "https://otpapigw.g318.com",
-      "https://ubodergatez.g318.com"
+      "https://prebordergwpm.flfa.store",
+      "https://pmbodergw.flfa.store",
+      "https://play.flfa.store",
+      "https://otpapigw.flfa.store",
+      "https://ubodergatez.flfa.store"
     ]
   },
   "firebaseConfig": {
@@ -3578,7 +3578,7 @@
     "saConfig": {
       "appIdentifyKey": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
       "appIdentifyKeyIOS": "4f6c2a83-9b1d-47e5-83a4-6c9e2b5d1f78",
-      "baseURL": "https://attestapy.g318.com/v1",
+      "baseURL": "https://attestapy.flfa.store/v1",
       "challenge": "/app-attest/challenge",
       "check": "/app-attest/check",
       "endpoints": [
@@ -3639,12 +3639,12 @@
       "register": "/app-attest/register",
       "wsEndpoints": [
         {
-          "from": "carkgwaiz.g318.com",
-          "to": "carkgwaizv2.g318.com"
+          "from": "carkgwaiz.flfa.store",
+          "to": "carkgwaizv2.flfa.store"
         },
         {
-          "from": "mynisketgw.g318.com",
-          "to": "mynisketgwv2.g318.com"
+          "from": "mynisketgw.flfa.store",
+          "to": "mynisketgwv2.flfa.store"
         }
       ]
     },
@@ -3659,7 +3659,7 @@
     "lsHot": {},
     "lsNew": {},
     "lsTag": "napthecao",
-    "urlAPIMaintenance": "https://pmbodergw.g318.com/payment/mainte"
+    "urlAPIMaintenance": "https://pmbodergw.flfa.store/payment/mainte"
   },
   "gameremove": "kts_9982,kts_9996,kts_9967,vgmn_113,sbt_1000,lcvv_10011_evo,lcvv_10011_vivo,vgmn_112,vgmn_111,vgmn_888,vgmn_889",
   "gameyourbetokConfig": {
@@ -3683,7 +3683,7 @@
     "loadingUrl": "/banner/banner_loadingIdolLive.jpg?v=2",
     "reloadTime": 300
   },
-  "images_url": "https://play.g318.com",
+  "images_url": "https://play.flfa.store",
   "inbox": {
     "count": "/inbox/count.aspx",
     "delete": "/inbox/delete.aspx",
@@ -3950,11 +3950,11 @@
   },
   "jackpot_history_url": "/glms/v1/jp/h/g8",
   "jackpot_url": "/glms/v1/jp?platform_id=g8&gid=ktf_1999,kts_9991,kts_9998,kts_9987,kts_9968,kts_9985,kts_9999,ktmn_5998,100,101,9,14,218,204,199,202,206,kts_9906,kts_9988,224,221,10110,10109,10111,kts_9831,kts_9848,270,88,89,98,99,kts_9710,10888",
-  "kenoSocket": "wss://wspub-keno.g318.com/",
+  "kenoSocket": "wss://wspub-keno.flfa.store/",
   "kycConfig": {
     "active": true,
     "checkUrl": "/user/kyc.aspx",
-    "openUrl": "https://kycgatewey.g318.com/api/giftpro/get-url?displayName={dn}",
+    "openUrl": "https://kycgatewey.flfa.store/api/giftpro/get-url?displayName={dn}",
     "secretKey": "Ih66N96wftzm"
   },
   "listBundleID": "com.gomath.mathrungame,com.gomath.mathrungame.preprod,com.gamego.preprodnew,com.gamegopre.prenew,com.clean.oceanfish,com.clean.oceanfish,com.aircraft.number,com.gamego.preprodnew.3,com.gamego.prenew.4,com.bug.destroy,com.hitsou.uvenir,com.hitb.bugg",
@@ -4059,7 +4059,7 @@
     "timeRefreshListRoom": 10,
     "timeRefreshListRoomChongQuay": 10
   },
-  "liveChatOriginalUrl": "https://livechat.g318.com/support/4102?xtoken={xtoken}",
+  "liveChatOriginalUrl": "https://livechat.flfa.store/support/4102?xtoken={xtoken}",
   "live_chat_url": "https://secure.livechatinc.com/licence/14863323/v2/open_chat.cgi?groups=2&b=go88",
   "localizationConfig": {
     "urlCSV": "/banner/LocalizeAll.csv"
@@ -4083,10 +4083,10 @@
       6
     ],
     "thongBaoCuocLodeDisable": "Lựa chọn này đang bảo trì, vui lòng quay lại sau",
-    "urlLode": "https://api-vgjt.g318.com/ld3m",
-    "urlLodeST": "https://api-rng.g318.com",
-    "urlLodeSTMd5": "https://api-vgjt.g318.com/ldmd5",
-    "urlSocketLodeSTMd5": "wss://api-vgjt.g318.com/ldmd5/ws?token="
+    "urlLode": "https://api-vgjt.flfa.store/ld3m",
+    "urlLodeST": "https://api-rng.flfa.store",
+    "urlLodeSTMd5": "https://api-vgjt.flfa.store/ldmd5",
+    "urlSocketLodeSTMd5": "wss://api-vgjt.flfa.store/ldmd5/ws?token="
   },
   "logDeviceURL": "/gwms/v1/collect-device.aspx",
   "lsGameIDAllowShowBtnNapPopupUserInfo": [
@@ -5405,11 +5405,11 @@
     "active": false,
     "allowRegister": true,
     "isShowPopupNoti": false,
-    "lp": "web-hitclub.g318.com",
-    "lpApp": "hitclub.g318.com",
+    "lp": "web-hitclub.flfa.store",
+    "lpApp": "hitclub.flfa.store",
     "name": "HIT CLUB",
     "time": "25/2/2023",
-    "url": "https://hitclub.g318.com/"
+    "url": "https://hitclub.flfa.store/"
   },
   "nextVersionInfo": {
     "AKTVManifestUrl": "/preprod/go88/3.0.630/aktv.manifest",
@@ -5461,8 +5461,8 @@
   "notifyTaiXiuMd5Url": "/glms/v1/notify/taixiu?platform_id=g8&gid=vgmn_101",
   "notifyTaiXiuUrl": "/glms/v1/notify/taixiu?platform_id=g8",
   "numbergame": {
-    "api": "https://api-nbg.g318.com/web/",
-    "socket": "wss://ws-nbg.g318.com/"
+    "api": "https://api-nbg.flfa.store/web/",
+    "socket": "wss://ws-nbg.flfa.store/"
   },
   "otp": {
     "get-otp": "/gwms/v1/otp/get-code.aspx",
@@ -5559,7 +5559,7 @@
           "url": "https://coin12.com?utm_source=BC114102"
         }
       ],
-      "urlStatus": "https://pmbodergw.g318.com/payment/crypto/d/status"
+      "urlStatus": "https://pmbodergw.flfa.store/payment/crypto/d/status"
     },
     "cryptoHanMuc": [
       -1,
@@ -5568,7 +5568,7 @@
       90000000
     ],
     "cryptoLimitPerWithdraw": 0,
-    "cryptoSuppport": "https://pmbodergw.g318.com/usr/updu",
+    "cryptoSuppport": "https://pmbodergw.flfa.store/usr/updu",
     "cryptoWithdrawConfig": {
       "btnKDGStatus": 11,
       "btnUSDT_TRC20Status": 0,
@@ -5617,16 +5617,16 @@
           "url": "https://coin12.com?utm_source=BC114102"
         }
       ],
-      "urlStatus": "https://pmbodergw.g318.com/payment/crypto/w/status"
+      "urlStatus": "https://pmbodergw.flfa.store/payment/crypto/w/status"
     },
     "defauleTabPopupNap": 1,
     "disableVerifyCodepay": true,
     "ewallet": {
-      "apiCancelOrder": "https://pmbodergw.g318.com/payment/ewallet/cancel-order",
-      "apiDeleteOrder": "https://pmbodergw.g318.com/payment/cancelInv",
-      "apiFetchStatus": "https://pmbodergw.g318.com/payment/ewallet/status",
-      "apiOrder": "https://pmbodergw.g318.com/payment/ewallet/order",
-      "apiTransferred": "https://pmbodergw.g318.com/payment/cp/inv",
+      "apiCancelOrder": "https://pmbodergw.flfa.store/payment/ewallet/cancel-order",
+      "apiDeleteOrder": "https://pmbodergw.flfa.store/payment/cancelInv",
+      "apiFetchStatus": "https://pmbodergw.flfa.store/payment/ewallet/status",
+      "apiOrder": "https://pmbodergw.flfa.store/payment/ewallet/order",
+      "apiTransferred": "https://pmbodergw.flfa.store/payment/cp/inv",
       "chooseNccDefault": [
         0,
         1,
@@ -5635,7 +5635,7 @@
       "isShowBtnTransfer": true,
       "isUseCodePayTransfer": true
     },
-    "getotp_url": "https://pmbodergw.g318.com/otp/getSMSOTP",
+    "getotp_url": "https://pmbodergw.flfa.store/otp/getSMSOTP",
     "giftcode_url": "/gwms/v1/giftcode.aspx",
     "hidden_tab": "3",
     "history_url": "/log/lsgd.aspx",
@@ -5656,11 +5656,11 @@
     "nicePayComplainShowButtonTime": 60,
     "nicePayShowButtonTime": 300,
     "paySuppport": "",
-    "payment_url": "https://pmbodergw.g318.com/payment",
-    "payment_url2": "https://pmbodergw.g318.com/pm",
+    "payment_url": "https://pmbodergw.flfa.store/payment",
+    "payment_url2": "https://pmbodergw.flfa.store/pm",
     "safe_load": "/gwms/v1/safe/load.aspx",
     "safe_transfer": "/gwms/v1/safe/transfer.aspx",
-    "scan_api_url": "https://pmbodergw.g318.com/payment/card/scan-url",
+    "scan_api_url": "https://pmbodergw.flfa.store/payment/card/scan-url",
     "scan_is_webview": false,
     "tabsToHide": [
       2,
@@ -5694,85 +5694,85 @@
       ]
     },
     "urls": {
-      "addDoc": "https://pmbodergw.g318.com/payment/chkinvdoc",
-      "cancelInv": "https://pmbodergw.g318.com/payment/cancelInv",
-      "cancelInvWithd": "https://pmbodergw.g318.com/payment/cancelInvWithd",
-      "getBankSieuToc": "https://pmbodergw.g318.com/payment/smart/banks_avaiable",
-      "getBankSieuTocV2": "https://pmbodergw.g318.com/payment/smartv2/banks_avaiable/go88",
-      "getCardAvailable": "https://pmbodergw.g318.com/payment/card/avaiable/go88",
-      "getCheckCountdowPayQRCode": "https://pmbodergw.g318.com/payment/cpp?xtoken={xtoken}&method={method}",
-      "getCodePayExtProvider": "https://pmbodergw.g318.com/payment/ext-provider/status/v2",
-      "getHistory": "https://pmbodergw.g318.com/payment/history",
-      "getListBank": "https://pmbodergw.g318.com/payment/bw/go88",
-      "getListBankThuCong": "https://pmbodergw.g318.com/payment/banks/go88",
-      "getListCodeProcessing": "https://pmbodergw.g318.com/payment/camp",
-      "getListTheCao": "https://pmbodergw.g318.com/payment/cards/go88",
-      "getLsgdHistory": "https://pmbodergw.g318.com/log/lsgd.aspx",
-      "getNapNhanh": "https://pmbodergw.g318.com/payment/fastcp",
-      "getNicePayStatus": "https://pmbodergw.g318.com/payment/np/status",
-      "getNicePayStatusV2": "https://pmbodergw.g318.com/payment/np/status?version=v2",
-      "getNicePayStatusV3": "https://pmbodergw.g318.com/payment/np/processing",
-      "getOtp": "https://pmbodergw.g318.com/otp/getSMSOTP",
-      "getSwitchboardActivePhoneNumber": "https://pmbodergw.g318.com/payment/switchboard",
-      "postBamMomo": "https://pmbodergw.g318.com/payment/bam",
-      "postBamViettelPay": "https://pmbodergw.g318.com/payment/bvtp/go88",
-      "postCamMomo": "https://pmbodergw.g318.com/payment/cam",
-      "postCamViettelPay": "https://pmbodergw.g318.com/payment/cvtp/go88",
-      "postCheckAccountNumber": "https://pmbodergw.g318.com/payment/fba",
-      "postCheckPhieuRut": "https://pmbodergw.g318.com/pm/invvp",
-      "postCheckStatusOtp": "https://pmbodergw.g318.com/sms/coc",
-      "postChinhChu": "https://pmbodergw.g318.com/payment/ub/go88",
-      "postChinhChuV2": "https://pmbodergw.g318.com/payment/ubv2/go88",
-      "postCodePay": "https://pmbodergw.g318.com/payment/cpv2",
-      "postCodePayExtProviderCancel": "https://pmbodergw.g318.com/payment/ext-provider/cancel-order",
-      "postCodePayExtProviderOrder": "https://pmbodergw.g318.com/payment/ext-provider/order",
-      "postCoinExchangeRut": "https://pmbodergw.g318.com/payment/crypwv3/go88",
-      "postCryptoHanMucRut": "https://pmbodergw.g318.com/payment/cryplv/go88",
-      "postCryptoRut": "https://pmbodergw.g318.com/payment/crypw/go88",
-      "postCryptoRutV2": "https://pmbodergw.g318.com/payment/crypwv3/hit",
-      "postCryptoTienDaRut": "https://pmbodergw.g318.com/payment/amowdcryp/go88",
-      "postCryptoTyGiaNap": "https://pmbodergw.g318.com/payment/gcrypr/go88",
-      "postCryptoTyGiaNapV2": "https://pmbodergw.g318.com/payment/gcryprate",
-      "postCryptoTyGiaRut": "https://pmbodergw.g318.com/payment/gcrypwr/go88",
-      "postCryptoTyGiaRutV2": "https://pmbodergw.g318.com/payment/gcryprate",
-      "postCryptoUpdateMethod": "https://pmbodergw.g318.com/payment/usr/updu/go88",
-      "postDepositNetwork": "https://pmbodergw.g318.com/payment/gcrypnw/d",
-      "postDepositToken": "https://pmbodergw.g318.com/payment/gcrypc/d",
-      "postDepositUpdateMethod": "https://pmbodergw.g318.com/payment/usr/updu",
-      "postExchangeRate": "https://pmbodergw.g318.com/payment/gcryprate",
+      "addDoc": "https://pmbodergw.flfa.store/payment/chkinvdoc",
+      "cancelInv": "https://pmbodergw.flfa.store/payment/cancelInv",
+      "cancelInvWithd": "https://pmbodergw.flfa.store/payment/cancelInvWithd",
+      "getBankSieuToc": "https://pmbodergw.flfa.store/payment/smart/banks_avaiable",
+      "getBankSieuTocV2": "https://pmbodergw.flfa.store/payment/smartv2/banks_avaiable/go88",
+      "getCardAvailable": "https://pmbodergw.flfa.store/payment/card/avaiable/go88",
+      "getCheckCountdowPayQRCode": "https://pmbodergw.flfa.store/payment/cpp?xtoken={xtoken}&method={method}",
+      "getCodePayExtProvider": "https://pmbodergw.flfa.store/payment/ext-provider/status/v2",
+      "getHistory": "https://pmbodergw.flfa.store/payment/history",
+      "getListBank": "https://pmbodergw.flfa.store/payment/bw/go88",
+      "getListBankThuCong": "https://pmbodergw.flfa.store/payment/banks/go88",
+      "getListCodeProcessing": "https://pmbodergw.flfa.store/payment/camp",
+      "getListTheCao": "https://pmbodergw.flfa.store/payment/cards/go88",
+      "getLsgdHistory": "https://pmbodergw.flfa.store/log/lsgd.aspx",
+      "getNapNhanh": "https://pmbodergw.flfa.store/payment/fastcp",
+      "getNicePayStatus": "https://pmbodergw.flfa.store/payment/np/status",
+      "getNicePayStatusV2": "https://pmbodergw.flfa.store/payment/np/status?version=v2",
+      "getNicePayStatusV3": "https://pmbodergw.flfa.store/payment/np/processing",
+      "getOtp": "https://pmbodergw.flfa.store/otp/getSMSOTP",
+      "getSwitchboardActivePhoneNumber": "https://pmbodergw.flfa.store/payment/switchboard",
+      "postBamMomo": "https://pmbodergw.flfa.store/payment/bam",
+      "postBamViettelPay": "https://pmbodergw.flfa.store/payment/bvtp/go88",
+      "postCamMomo": "https://pmbodergw.flfa.store/payment/cam",
+      "postCamViettelPay": "https://pmbodergw.flfa.store/payment/cvtp/go88",
+      "postCheckAccountNumber": "https://pmbodergw.flfa.store/payment/fba",
+      "postCheckPhieuRut": "https://pmbodergw.flfa.store/pm/invvp",
+      "postCheckStatusOtp": "https://pmbodergw.flfa.store/sms/coc",
+      "postChinhChu": "https://pmbodergw.flfa.store/payment/ub/go88",
+      "postChinhChuV2": "https://pmbodergw.flfa.store/payment/ubv2/go88",
+      "postCodePay": "https://pmbodergw.flfa.store/payment/cpv2",
+      "postCodePayExtProviderCancel": "https://pmbodergw.flfa.store/payment/ext-provider/cancel-order",
+      "postCodePayExtProviderOrder": "https://pmbodergw.flfa.store/payment/ext-provider/order",
+      "postCoinExchangeRut": "https://pmbodergw.flfa.store/payment/crypwv3/go88",
+      "postCryptoHanMucRut": "https://pmbodergw.flfa.store/payment/cryplv/go88",
+      "postCryptoRut": "https://pmbodergw.flfa.store/payment/crypw/go88",
+      "postCryptoRutV2": "https://pmbodergw.flfa.store/payment/crypwv3/hit",
+      "postCryptoTienDaRut": "https://pmbodergw.flfa.store/payment/amowdcryp/go88",
+      "postCryptoTyGiaNap": "https://pmbodergw.flfa.store/payment/gcrypr/go88",
+      "postCryptoTyGiaNapV2": "https://pmbodergw.flfa.store/payment/gcryprate",
+      "postCryptoTyGiaRut": "https://pmbodergw.flfa.store/payment/gcrypwr/go88",
+      "postCryptoTyGiaRutV2": "https://pmbodergw.flfa.store/payment/gcryprate",
+      "postCryptoUpdateMethod": "https://pmbodergw.flfa.store/payment/usr/updu/go88",
+      "postDepositNetwork": "https://pmbodergw.flfa.store/payment/gcrypnw/d",
+      "postDepositToken": "https://pmbodergw.flfa.store/payment/gcrypc/d",
+      "postDepositUpdateMethod": "https://pmbodergw.flfa.store/payment/usr/updu",
+      "postExchangeRate": "https://pmbodergw.flfa.store/payment/gcryprate",
       "postGiftCode": "/gwms/v1/giftcode.aspx",
-      "postIBanking": "https://pmbodergw.g318.com/payment/bcp/go88",
-      "postMaintenance": "https://pmbodergw.g318.com/payment/mainte",
-      "postMarkPayQRCodeAsUsed": "https://pmbodergw.g318.com/payment/cp/inv?xtoken={xtoken}",
-      "postMarkPayQRCodeAsUsedV2": "https://pmbodergw.g318.com/payment/cp/inv?version=v2&xtoken={xtoken}",
-      "postNicePayCancel": "https://pmbodergw.g318.com/payment/np/cancel",
-      "postNicePayInfo": "https://pmbodergw.g318.com/payment/np",
-      "postNicePayInfoV2": "https://pmbodergw.g318.com/payment/np?version=v2",
-      "postQR4Ibanking": "https://pmbodergw.g318.com/payment/qrcb/go88",
-      "postRutNganHang": "https://pmbodergw.g318.com/payment/withdrawv2",
-      "postRutTheCao": "https://pmbodergw.g318.com/payment/withdraw/card/go88",
+      "postIBanking": "https://pmbodergw.flfa.store/payment/bcp/go88",
+      "postMaintenance": "https://pmbodergw.flfa.store/payment/mainte",
+      "postMarkPayQRCodeAsUsed": "https://pmbodergw.flfa.store/payment/cp/inv?xtoken={xtoken}",
+      "postMarkPayQRCodeAsUsedV2": "https://pmbodergw.flfa.store/payment/cp/inv?version=v2&xtoken={xtoken}",
+      "postNicePayCancel": "https://pmbodergw.flfa.store/payment/np/cancel",
+      "postNicePayInfo": "https://pmbodergw.flfa.store/payment/np",
+      "postNicePayInfoV2": "https://pmbodergw.flfa.store/payment/np?version=v2",
+      "postQR4Ibanking": "https://pmbodergw.flfa.store/payment/qrcb/go88",
+      "postRutNganHang": "https://pmbodergw.flfa.store/payment/withdrawv2",
+      "postRutTheCao": "https://pmbodergw.flfa.store/payment/withdraw/card/go88",
       "postSafeLoad": "/gwms/v1/safe/load.aspx",
       "postSafeTransfer": "/gwms/v1/safe/transfer.aspx",
-      "postSendOtp": "https://pmbodergw.g318.com/otp/send",
-      "postSmart": "https://pmbodergw.g318.com/payment/smart/go88",
-      "postSmartOtp": "https://pmbodergw.g318.com/payment/smart/otp",
-      "postSmartOtpType1": "https://pmbodergw.g318.com/payment/smartotp",
-      "postSmartOtpType2": "https://pmbodergw.g318.com/payment/smartf",
-      "postTaoPhieuNapTC": "https://pmbodergw.g318.com/payment/bank",
-      "postTheCao": "https://pmbodergw.g318.com/payment/card/go88",
-      "postUpdateWalletAddress": "https://pmbodergw.g318.com/payment/crypaddress",
-      "postV2Smart": "https://pmbodergw.g318.com/v2/payment/smart",
-      "postV2SmartCheck": "https://pmbodergw.g318.com/v2/payment/smart/check",
+      "postSendOtp": "https://pmbodergw.flfa.store/otp/send",
+      "postSmart": "https://pmbodergw.flfa.store/payment/smart/go88",
+      "postSmartOtp": "https://pmbodergw.flfa.store/payment/smart/otp",
+      "postSmartOtpType1": "https://pmbodergw.flfa.store/payment/smartotp",
+      "postSmartOtpType2": "https://pmbodergw.flfa.store/payment/smartf",
+      "postTaoPhieuNapTC": "https://pmbodergw.flfa.store/payment/bank",
+      "postTheCao": "https://pmbodergw.flfa.store/payment/card/go88",
+      "postUpdateWalletAddress": "https://pmbodergw.flfa.store/payment/crypaddress",
+      "postV2Smart": "https://pmbodergw.flfa.store/v2/payment/smart",
+      "postV2SmartCheck": "https://pmbodergw.flfa.store/v2/payment/smart/check",
       "postVerifyDeviceWithdraw": "/safe/verifydevicewithdraw.aspx",
-      "postVerifyOtp": "https://pmbodergw.g318.com/otp/verify",
-      "postVerifySMSOtp": "https://pmbodergw.g318.com/sms/sotpcp",
-      "postWalletAddress": "https://pmbodergw.g318.com/payment/gcrypaddress",
-      "postWalletInfo": "https://pmbodergw.g318.com/payment/gcrypa",
-      "postWalletInfoV2": "https://pmbodergw.g318.com/payment/gcrypaddress",
-      "postWithdrawNetwork": "https://pmbodergw.g318.com/payment/gcrypnw/w",
-      "postWithdrawToken": "https://pmbodergw.g318.com/payment/gcrypc/w",
-      "submitNameChinhChu": "https://pmbodergw.g318.com/payment/aub/go88",
-      "thuCong": "https://pmbodergw.g318.com/payment/bank",
+      "postVerifyOtp": "https://pmbodergw.flfa.store/otp/verify",
+      "postVerifySMSOtp": "https://pmbodergw.flfa.store/sms/sotpcp",
+      "postWalletAddress": "https://pmbodergw.flfa.store/payment/gcrypaddress",
+      "postWalletInfo": "https://pmbodergw.flfa.store/payment/gcrypa",
+      "postWalletInfoV2": "https://pmbodergw.flfa.store/payment/gcrypaddress",
+      "postWithdrawNetwork": "https://pmbodergw.flfa.store/payment/gcrypnw/w",
+      "postWithdrawToken": "https://pmbodergw.flfa.store/payment/gcrypc/w",
+      "submitNameChinhChu": "https://pmbodergw.flfa.store/payment/aub/go88",
+      "thuCong": "https://pmbodergw.flfa.store/payment/bank",
       "verifyDeviceWithdraw": "/safe/verifydevicewithdraw.aspx"
     },
     "verifyDeviceWithdraw": "/safe/verifydevicewithdraw.aspx"
@@ -6495,10 +6495,10 @@
       "isMaintenance": true,
       "txtEmptyAwaitDrawnTime": "Danh sách thắng giải được công bố vào lúc {0}",
       "txtEmptyBeforeDrawnTime": "Danh sách thắng giải được công bố vào lúc {0}",
-      "urlGetCurrentJackpot": "https://gali.g318.com/jackpot/current-jackpot",
-      "urlGetMyRaffle": "https://gali.g318.com/jackpot/my-raffle?pageNo={0}&pageSize={1}",
-      "urlGetWinner": "https://gali.g318.com/jackpot/jackpot-winners",
-      "urlWSEventJP": "wss://nowsjk.g318.com"
+      "urlGetCurrentJackpot": "https://gali.flfa.store/jackpot/current-jackpot",
+      "urlGetMyRaffle": "https://gali.flfa.store/jackpot/my-raffle?pageNo={0}&pageSize={1}",
+      "urlGetWinner": "https://gali.flfa.store/jackpot/jackpot-winners",
+      "urlWSEventJP": "wss://nowsjk.flfa.store"
     },
     "brandCode": "BC114103",
     "faqEventJP": {
@@ -6540,97 +6540,97 @@
     "themes": {
       "worldCup": false
     },
-    "url": "https://g318.com",
+    "url": "https://flfa.store",
     "urlHome": "/banner",
-    "urlMobile": "https://m.g318.com"
+    "urlMobile": "https://m.flfa.store"
   },
   "server_vg": {
     "card_game": {
-      "host": "wss://carkgwaiz.g318.com:443",
+      "host": "wss://carkgwaiz.flfa.store:443",
       "isNeedVerifyTokenFirst": true,
       "isSkipVerifyWhenLogin": true,
       "isSubProtocol": true,
       "port": 80,
-      "uri": "wss://carkgwaiz.g318.com:443/websocket"
+      "uri": "wss://carkgwaiz.flfa.store:443/websocket"
     },
     "keno": {
-      "host": "https://keno.g318.com",
+      "host": "https://keno.flfa.store",
       "operator_id": 2000,
       "port": 80,
-      "url": "https://keno.g318.com?operator_id=2000"
+      "url": "https://keno.flfa.store?operator_id=2000"
     },
     "like_casino": {
       "operator": 3004378,
       "tables": [
         {
           "id": 1,
-          "img": "https://play-fa88.g318.com/img/Roulette_1.png",
+          "img": "https://play-fa88.flfa.store/img/Roulette_1.png",
           "name": "Live Multi View Roulette",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=roulette&tableid=1&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=roulette&tableid=1&serverid=6401748"
         },
         {
           "id": 43,
-          "img": "https://play-fa88.g318.com/img/Roulette_3.png",
+          "img": "https://play-fa88.flfa.store/img/Roulette_3.png",
           "name": "Sun Macau VIP Roulette",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=roulette&tableid=43&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=roulette&tableid=43&serverid=6401748"
         },
         {
           "id": 178,
-          "img": "https://play-fa88.g318.com/img/Roulette_5.png",
+          "img": "https://play-fa88.flfa.store/img/Roulette_5.png",
           "name": "VIP Turkish Roulette",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=roulette&tableid=178&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=roulette&tableid=178&serverid=6401748"
         },
         {
           "id": 26,
-          "img": "https://play-fa88.g318.com/img/Roulette_2.png",
+          "img": "https://play-fa88.flfa.store/img/Roulette_2.png",
           "name": "Latin Roulette",
           "schedule": "12:00 - 04:00 GMT+0 Monday to Friday",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=roulette&tableid=26&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=roulette&tableid=26&serverid=6401748"
         },
         {
           "id": 182,
-          "img": "https://play-fa88.g318.com/img/Ameracan_1.png",
+          "img": "https://play-fa88.flfa.store/img/Ameracan_1.png",
           "name": "Portuguese -Spanish Roulette",
           "schedule": "12:00 - 04:00 GMT+0 Monday to Friday",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=roulette&tableid=182&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=roulette&tableid=182&serverid=6401748"
         },
         {
           "id": 3,
-          "img": "https://play-fa88.g318.com/img/Baccarat_1.png",
+          "img": "https://play-fa88.flfa.store/img/Baccarat_1.png",
           "name": "Baccarat 1",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=baccarat&tableid=3&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=baccarat&tableid=3&serverid=6401748"
         },
         {
           "id": 28,
-          "img": "https://play-fa88.g318.com/img/Baccarat_2.png",
+          "img": "https://play-fa88.flfa.store/img/Baccarat_2.png",
           "name": "Baccarat 2",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=baccarat&tableid=28&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=baccarat&tableid=28&serverid=6401748"
         },
         {
           "id": 27,
-          "img": "https://play-fa88.g318.com/img/Baccarat_3.png",
+          "img": "https://play-fa88.flfa.store/img/Baccarat_3.png",
           "name": "Baccarat 3",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=baccarat&tableid=27&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=baccarat&tableid=27&serverid=6401748"
         },
         {
           "id": 16,
-          "img": "https://play-fa88.g318.com/img/Blackjack_1.png",
+          "img": "https://play-fa88.flfa.store/img/Blackjack_1.png",
           "name": "Live Blackjack",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=blackjack&tableid=16&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=blackjack&tableid=16&serverid=6401748"
         },
         {
           "id": 222,
-          "img": "https://play-fa88.g318.com/img/Blackjack_2.png",
+          "img": "https://play-fa88.flfa.store/img/Blackjack_2.png",
           "name": "Turkish blackjack VIP",
           "schedule": "24/7",
-          "url": "https://tables.g318.com?operatorid=3004378&language=VT&application=blackjack&tableid=222&serverid=6401748"
+          "url": "https://tables.flfa.store?operatorid=3004378&language=VT&application=blackjack&tableid=222&serverid=6401748"
         }
       ],
       "vivo": {
@@ -6810,10 +6810,10 @@
             ]
           }
         ],
-        "url_launch_game": "https://tables.g318.com/?application=lobby&language=VT&operatorID=3004378&serverID=6401748",
-        "url_launch_game_sample": "https://tables.g318.com/?application=lobby&language=VT&operatorID=3004378&serverID=6401748&token=<TOKEN>&selectedGame=&lt;SELECTED_GAME&gt;",
-        "url_launch_game_table": "https://tables.g318.com?operatorid=3004378&language=VT&serverid=6401748",
-        "url_launch_game_table_sample": "https://tables.g318.com?operatorid=3004378&language=VT&serverid=6401748&application=<APPLICATION>&tableid=<TABLE_ID>&token=<TOKEN>"
+        "url_launch_game": "https://tables.flfa.store/?application=lobby&language=VT&operatorID=3004378&serverID=6401748",
+        "url_launch_game_sample": "https://tables.flfa.store/?application=lobby&language=VT&operatorID=3004378&serverID=6401748&token=<TOKEN>&selectedGame=&lt;SELECTED_GAME&gt;",
+        "url_launch_game_table": "https://tables.flfa.store?operatorid=3004378&language=VT&serverid=6401748",
+        "url_launch_game_table_sample": "https://tables.flfa.store?operatorid=3004378&language=VT&serverid=6401748&application=<APPLICATION>&tableid=<TABLE_ID>&token=<TOKEN>"
       }
     },
     "live_casino": {
@@ -6823,9 +6823,9 @@
             "iconUrl": "/livecasino/imgs",
             "prefix": "",
             "url_auth": "/user/evo_login",
-            "url_auth_sample": "https://gwmrsfive.g318.com/user/evo_login?token=<TOKEN>&gtype=<GAME_TYPE>&gif=<GIF>&tid=<TABLE_ID>",
-            "url_launch_game": "https://spadetechplay.g318.com",
-            "url_launch_game_sample": "https://spadetechplay.g318.com/<ENTRY>"
+            "url_auth_sample": "https://gwmrsfive.flfa.store/user/evo_login?token=<TOKEN>&gtype=<GAME_TYPE>&gif=<GIF>&tid=<TABLE_ID>",
+            "url_launch_game": "https://spadetechplay.flfa.store",
+            "url_launch_game_sample": "https://spadetechplay.flfa.store/<ENTRY>"
           },
           "listRoom": [
             {
@@ -7106,10 +7106,10 @@
           "config": {
             "iconUrl": "/livecasino/imgs",
             "prefix": "",
-            "url_launch_game": "https://tables.g318.com/?language=VT&operatorID=3004378&serverID=6401748",
-            "url_launch_game_sample": "https://tables.g318.com/?application=lobby&language=VT&operatorID=3004378&serverID=6401748&token=<TOKEN>&selectedGame=&lt;SELECTED_GAME&gt",
-            "url_launch_game_table": "https://tables.g318.com?operatorid=3004378&language=VT&serverid=6401748",
-            "url_launch_game_table_sample": "https://tables.g318.com?operatorid=3004378&language=VT&serverid=6401748&application=<APPLICATION>&tableid=<TABLE_ID>&token=<TOKEN>"
+            "url_launch_game": "https://tables.flfa.store/?language=VT&operatorID=3004378&serverID=6401748",
+            "url_launch_game_sample": "https://tables.flfa.store/?application=lobby&language=VT&operatorID=3004378&serverID=6401748&token=<TOKEN>&selectedGame=&lt;SELECTED_GAME&gt",
+            "url_launch_game_table": "https://tables.flfa.store?operatorid=3004378&language=VT&serverid=6401748",
+            "url_launch_game_table_sample": "https://tables.flfa.store?operatorid=3004378&language=VT&serverid=6401748&application=<APPLICATION>&tableid=<TABLE_ID>&token=<TOKEN>"
           },
           "listRoom": [
             {
@@ -7367,21 +7367,21 @@
       "list": "/gwms/v1/lc-lobby.aspx"
     },
     "lode": {
-      "host": "https://web-sg.g318.com",
+      "host": "https://web-sg.flfa.store",
       "port": 80,
-      "url": "https://web-sg.g318.com/?style=yellow"
+      "url": "https://web-sg.flfa.store/?style=yellow"
     },
     "mini_game": {
-      "host": "wss://mynisketgw.g318.com:443",
+      "host": "wss://mynisketgw.flfa.store:443",
       "isSubProtocol": true,
       "port": 443,
-      "uri": "wss://mynisketgw.g318.com:443/websocket"
+      "uri": "wss://mynisketgw.flfa.store:443/websocket"
     },
     "number_game": {
-      "host": "https://nbg.g318.com",
+      "host": "https://nbg.flfa.store",
       "operator_id": 1000,
       "port": 80,
-      "url": "https://nbg.g318.com?operator_id=1000"
+      "url": "https://nbg.flfa.store?operator_id=1000"
     },
     "sportbook_at": {
       "get_url": "/onework/url.aspx",
@@ -7391,58 +7391,58 @@
       "url": "/onework/load.aspx"
     },
     "sportbook_sb": {
-      "host": "https://sport-sbtyo.g318.com",
+      "host": "https://sport-sbtyo.flfa.store",
       "port": 80,
-      "url": "https://sport-sbtyo.g318.com",
-      "url_desktop": "https://prod322-bti-sports.g318.com/vi/asian-view/?operatorToken=",
-      "url_mobile": "https://prod322-bti-sports.g318.com/vi/sports/?operatorToken="
+      "url": "https://sport-sbtyo.flfa.store",
+      "url_desktop": "https://prod322-bti-sports.flfa.store/vi/asian-view/?operatorToken=",
+      "url_mobile": "https://prod322-bti-sports.flfa.store/vi/sports/?operatorToken="
     }
   },
-  "socketTechPlay": "wss://ws-tx-g8.g318.com",
+  "socketTechPlay": "wss://ws-tx-g8.flfa.store",
   "splitCf": {
     "enable": true,
     "lsN": [
       {
         "enable": true,
-        "f": "wss://carkgwaiz.g318.com",
-        "t": "wss://carkgwaizaps.g318.com"
+        "f": "wss://carkgwaiz.flfa.store",
+        "t": "wss://carkgwaizaps.flfa.store"
       },
       {
         "enable": true,
-        "f": "wss://mynisketgw.g318.com",
-        "t": "wss://mynygwaisaps.g318.com"
+        "f": "wss://mynisketgw.flfa.store",
+        "t": "wss://mynygwaisaps.flfa.store"
       },
       {
         "enable": false,
-        "f": "wss://mynylifes.g318.com",
-        "t": "wss://mynylifesaps.g318.com"
+        "f": "wss://mynylifes.flfa.store",
+        "t": "wss://mynylifesaps.flfa.store"
       },
       {
         "enable": true,
-        "f": "https://play.g318.com",
-        "t": "https://uboderappsgw.g318.com"
+        "f": "https://play.flfa.store",
+        "t": "https://uboderappsgw.flfa.store"
       },
       {
         "enable": true,
-        "f": "https://bodergatez-login.g318.com",
-        "t": "https://uboderappsgw.g318.com"
+        "f": "https://bodergatez-login.flfa.store",
+        "t": "https://uboderappsgw.flfa.store"
       },
       {
         "enable": true,
-        "f": "https://prebordergwpm.g318.com",
-        "t": "https://pmbodergw.g318.com"
+        "f": "https://prebordergwpm.flfa.store",
+        "t": "https://pmbodergw.flfa.store"
       }
     ],
     "lsW": [
       {
         "enable": false,
-        "f": "https://gw-staging.g318.com",
-        "t": "https://gwstag-utracking.g318.com"
+        "f": "https://gw-staging.flfa.store",
+        "t": "https://gwstag-utracking.flfa.store"
       },
       {
         "enable": true,
-        "f": "https://prebordergwpm.g318.com",
-        "t": "https://pmbodergw.g318.com"
+        "f": "https://prebordergwpm.flfa.store",
+        "t": "https://pmbodergw.flfa.store"
       }
     ],
     "v2": {
@@ -7488,8 +7488,8 @@
           "actions": [
             {
               "data": {
-                "from": "https://play.g318.com",
-                "to": "https://gwbordergandroysapp.g318.com"
+                "from": "https://play.flfa.store",
+                "to": "https://gwbordergandroysapp.flfa.store"
               },
               "enable": true,
               "type": "replace"
@@ -7507,8 +7507,8 @@
           "actions": [
             {
               "data": {
-                "from": "https://play.g318.com",
-                "to": "https://gwbordergiosapp.g318.com"
+                "from": "https://play.flfa.store",
+                "to": "https://gwbordergiosapp.flfa.store"
               },
               "enable": true,
               "type": "replace"
@@ -7526,8 +7526,8 @@
           "actions": [
             {
               "data": {
-                "from": "https://prebordergwpm.g318.com",
-                "to": "https://pmbodergw.g318.com"
+                "from": "https://prebordergwpm.flfa.store",
+                "to": "https://pmbodergw.flfa.store"
               },
               "enable": true,
               "type": "replace"
@@ -7575,29 +7575,29 @@
   "top_user_url": "/gwms/v1/rank.aspx",
   "tradingApp": {
     "domains": {
-      "urlCancelOrder": "https://exchangegw.g318.com/exchange/api/v1/transaction/cancellation",
-      "urlCheckValidPost": "https://exchangegw.g318.com/exchange/api/v1/transaction/pre-check",
-      "urlConfirmDepositOrder": "https://exchangegw.g318.com/exchange/api/v1/transaction/deposit/paid-confirmation",
-      "urlConfirmWithdrawOrder": "https://exchangegw.g318.com/exchange/api/v1/transaction/withdraw/received-confirmation",
-      "urlFastBuySell": "https://exchangegw.g318.com/exchange/api/v1/transaction/fast",
-      "urlGetOrderDetail": "https://exchangegw.g318.com/exchange/api/v1/order/{0}",
-      "urlGetOrders": "https://exchangegw.g318.com/exchange/api/v1/order?page={0}&limit={1}&type={2}&orderField={3}&orderDirection={4}",
-      "urlGetPaymentMethods": "https://exchangegw.g318.com/exchange/api/v1/user/payment-method",
-      "urlGetPostDetail": "https://exchangegw.g318.com/exchange/api/v1/post",
-      "urlGetPosts": "https://exchangegw.g318.com/exchange/api/v1/post?page={0}&limit={1}&assetName={2}&fiat={3}&type={4}",
-      "urlGetTransactionByExpressId": "https://exchangegw.g318.com/exchange/api/v1/transaction/express/{0}",
-      "urlGetTransactionByInvoiceId": "https://exchangegw.g318.com/exchange/api/v1/transaction/{0}",
-      "urlGetTransactionList": "https://exchangegw.g318.com/exchange/api/v1/transaction?page={0}&limit={1}&transactionStatus={2}&transactionType={3}",
-      "urlGetTransactionListByType": "https://exchangegw.g318.com/exchange/api/v1/transaction?page={0}&limit={1}&transactionType={2}",
-      "urlGetTransactionListDefault": "https://exchangegw.g318.com/exchange/api/v1/transaction/processing?page={0}&limit={1}",
-      "urlGetTransactionUploadUrl": "https://exchangegw.g318.com/exchange/api/v1/transaction/doc/{0}",
-      "urlHome": "https://exchangegw.g318.com",
-      "urlHomeWS": "ws://exchangegw.g318.com",
-      "urlHost": "https://web-hitclub.g318.com",
-      "urlMakeDepositOrder": "https://exchangegw.g318.com/exchange/api/v1/transaction",
-      "urlMakeWithdrawOrder": "https://exchangegw.g318.com/exchange/api/v1/transaction",
-      "urlRemoveBankStatement": "https://exchangegw.g318.com/exchange/api/v1/transaction/bank-statements-removing/{0}",
-      "urlUserBalance": "https://exchangegw.g318.com/exchange/api/v1/user/balance"
+      "urlCancelOrder": "https://exchangegw.flfa.store/exchange/api/v1/transaction/cancellation",
+      "urlCheckValidPost": "https://exchangegw.flfa.store/exchange/api/v1/transaction/pre-check",
+      "urlConfirmDepositOrder": "https://exchangegw.flfa.store/exchange/api/v1/transaction/deposit/paid-confirmation",
+      "urlConfirmWithdrawOrder": "https://exchangegw.flfa.store/exchange/api/v1/transaction/withdraw/received-confirmation",
+      "urlFastBuySell": "https://exchangegw.flfa.store/exchange/api/v1/transaction/fast",
+      "urlGetOrderDetail": "https://exchangegw.flfa.store/exchange/api/v1/order/{0}",
+      "urlGetOrders": "https://exchangegw.flfa.store/exchange/api/v1/order?page={0}&limit={1}&type={2}&orderField={3}&orderDirection={4}",
+      "urlGetPaymentMethods": "https://exchangegw.flfa.store/exchange/api/v1/user/payment-method",
+      "urlGetPostDetail": "https://exchangegw.flfa.store/exchange/api/v1/post",
+      "urlGetPosts": "https://exchangegw.flfa.store/exchange/api/v1/post?page={0}&limit={1}&assetName={2}&fiat={3}&type={4}",
+      "urlGetTransactionByExpressId": "https://exchangegw.flfa.store/exchange/api/v1/transaction/express/{0}",
+      "urlGetTransactionByInvoiceId": "https://exchangegw.flfa.store/exchange/api/v1/transaction/{0}",
+      "urlGetTransactionList": "https://exchangegw.flfa.store/exchange/api/v1/transaction?page={0}&limit={1}&transactionStatus={2}&transactionType={3}",
+      "urlGetTransactionListByType": "https://exchangegw.flfa.store/exchange/api/v1/transaction?page={0}&limit={1}&transactionType={2}",
+      "urlGetTransactionListDefault": "https://exchangegw.flfa.store/exchange/api/v1/transaction/processing?page={0}&limit={1}",
+      "urlGetTransactionUploadUrl": "https://exchangegw.flfa.store/exchange/api/v1/transaction/doc/{0}",
+      "urlHome": "https://exchangegw.flfa.store",
+      "urlHomeWS": "ws://exchangegw.flfa.store",
+      "urlHost": "https://web-hitclub.flfa.store",
+      "urlMakeDepositOrder": "https://exchangegw.flfa.store/exchange/api/v1/transaction",
+      "urlMakeWithdrawOrder": "https://exchangegw.flfa.store/exchange/api/v1/transaction",
+      "urlRemoveBankStatement": "https://exchangegw.flfa.store/exchange/api/v1/transaction/bank-statements-removing/{0}",
+      "urlUserBalance": "https://exchangegw.flfa.store/exchange/api/v1/user/balance"
     },
     "errorCodeByBE": [
       "c5001",
@@ -7695,11 +7695,11 @@
     "timeRefreshDetailInterval": 5,
     "timeRefreshPost": 10
   },
-  "urlKeno": "https://api-keno.g318.com/web/",
+  "urlKeno": "https://api-keno.flfa.store/web/",
   "urlQRCode": "https://api.qrserver.com/v1/create-qr-code/?data=@url&size=@wx@h",
-  "urlTXLive": "https://api-tx-g8.g318.com/api/v1/",
+  "urlTXLive": "https://api-tx-g8.flfa.store/api/v1/",
   "urlTime": "/lobby/info.aspx",
-  "urlXDLive": "https://api-csn-g8.g318.com/api/v1/",
+  "urlXDLive": "https://api-csn-g8.flfa.store/api/v1/",
   "useCmdGetListPlayerBC": true,
   "useCmdGetListPlayerXD": true,
   "user": {
@@ -7707,8 +7707,8 @@
     "auth_changepw_url2": "/verify/cc_changepass.aspx",
     "auth_url": "/verify/index.aspx",
     "collect_url": "/sw/collect",
-    "collect_v4_url": "https://api4.g318.com/sw/collect",
-    "collect_v6_url": "https://api6.g318.com/sw/collect",
+    "collect_v4_url": "https://api4.flfa.store/sw/collect",
+    "collect_v6_url": "https://api6.flfa.store/sw/collect",
     "fb_login_url": "/user/fblogin.aspx",
     "login_url": "/user/login.aspx",
     "logout_url": "/user/logout.aspx",

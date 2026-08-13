@@ -1,4 +1,0 @@
-interface:
-  display_name: "Go88 Frontend Patch"
-  short_description: "Patch local Go88 3.18 frontend for flfa.store deployment"
-  default_prompt: "Patch the local Go88 3.18 frontend and rebuild 8go88 for play.flfa.store"
